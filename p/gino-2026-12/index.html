@@ -203,11 +203,11 @@ function renderList(){
   const drafts = {}; box.querySelectorAll("textarea").forEach(t => drafts[t.id] = t.value);
   const open = new Set([...box.querySelectorAll("details[open]")].map(d => d.closest(".post").id));
   // vídeos PRIMEIRO, em destaque: a cliente precisa ver logo que esses viram vídeo (Fabio, 27/10)
-  box.innerHTML = (VIDEOS.length ? `<div class="vids"><h3>📌 Datas que já estão cuidadas</h3>
-      <p class="vlead">Estes dias não precisam de aprovação aqui. Logo abaixo estão as artes para aprovar.</p>
+  box.innerHTML = (VIDEOS.length ? `<div class="vids"><h3>Data já agendada</h3>
+      <p class="vlead">Este dia já está agendado e não precisa de aprovação. Logo abaixo estão as artes para aprovar.</p>
       ${VIDEOS.map(v => `<article class="vid" id="v-${v.id}">
       <div class="when"><b>${esc(v.quando)}</b><span>${esc(v.fmt)}</span></div><h4>${esc(v.titulo)}</h4>
-      <p><span class="tag">${esc(v.tag)}</span>${esc(v.aviso)}</p></article>`).join("")}</div><h3 class="arts-h">🖼️ Artes para aprovar</h3>` : "")
+      <p><span class="tag">${esc(v.tag)}</span>${esc(v.aviso)}</p></article>`).join("")}</div><h3 class="arts-h">Artes para aprovar</h3>` : "")
     + (list.length ? list.map(card).join("") : '<div class="empty">As artes aparecem aqui assim que ficarem prontas.</div>');
   Object.entries(drafts).forEach(([k,v]) => { const t = document.getElementById(k); if (t && v) t.value = v; });
   open.forEach(id => { const d = document.querySelector(`#${id} details`); if (d) d.open = true; });
