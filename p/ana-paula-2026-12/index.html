@@ -1,0 +1,304 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script src="../shim.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ana Paula Faller · Artes de Dezembro e férias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Página de aprovação das ARTES (genérica por cliente). Accent da marca da cliente via #A88445. */
+:root{
+  --paper:#FAF8F6; --surface:#FFFFFF; --soft:#F6EEDF; --line:#E8E1DA; --ink:#2A2624; --muted:#6E6660;
+  --accent:#A88445; --ok:#2F7A4F; --ok-bg:#E3F1E8; --warn:#A8620B; --warn-bg:#FBEEDC; --no:#A23B33; --no-bg:#F7E3E1;
+  --display:"Fraunces",Georgia,serif; --body:"Manrope","Helvetica Neue",Arial,sans-serif; --r:18px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#171412; --surface:#211D1A; --soft:#2C2622; --line:#38312C; --ink:#F2ECE6; --muted:#B4AAA1;
+  --ok:#7CC79A; --ok-bg:#1C2D23; --warn:#E9A957; --warn-bg:#33271A; --no:#E8857C; --no-bg:#35201E; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#171412; --surface:#211D1A; --soft:#2C2622; --line:#38312C; --ink:#F2ECE6; --muted:#B4AAA1;
+  --ok:#7CC79A; --ok-bg:#1C2D23; --warn:#E9A957; --warn-bg:#33271A; --no:#E8857C; --no-bg:#35201E; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 120px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.lct{height:74px;width:auto;mix-blend-mode:multiply}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .lct{filter:invert(1);mix-blend-mode:screen}}
+:root[data-theme="dark"] .lct{filter:invert(1);mix-blend-mode:screen}
+.who{display:flex;align-items:center;gap:12px;min-width:0}
+.who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.who b{display:block;font-size:14px}.who small{color:var(--muted);font-size:12px}
+.hero{padding:52px 0 34px;display:grid;gap:14px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,9vw,104px);line-height:.95;margin:0;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p{margin:0;max-width:58ch;color:var(--muted);font-size:16px}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.steps span{font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.steps i{font-style:normal;color:var(--accent);margin-right:6px}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4.4vw,40px);margin:0 0 22px}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:430px;margin:0 auto;border-radius:16px;overflow:hidden;background:var(--line)}
+.feed a{display:block;aspect-ratio:4/5;position:relative}
+.feed img{width:100%;height:100%;object-fit:cover;display:block}
+.feed .ph{background:var(--soft);display:grid;place-items:center;font-size:11px;color:var(--muted)}
+.feed .dot{position:absolute;right:6px;top:6px;width:13px;height:13px;border-radius:50%;border:2px solid #fff;background:#cfc7bf}
+.dot.s-aprovado{background:var(--ok)}.dot.s-ajuste{background:var(--warn)}.dot.s-recusado{background:var(--no)}
+.feedcap{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+.list{display:grid;gap:28px}
+.post{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;scroll-margin-top:20px}
+@media (max-width:820px){.post{grid-template-columns:1fr;padding:12px;gap:16px}}
+.slider{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#111}
+.track{display:flex;height:100%;transition:transform .3s ease}
+.track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover}
+.slider.story{aspect-ratio:9/16;max-height:640px;margin:0 auto}.slider.story .track img{object-fit:contain}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#222;font-size:20px;display:grid;place-items:center}
+.nav.pv{left:10px}.nav.nx{right:10px}
+.cnt{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;border-radius:999px;padding:2px 9px}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 0}.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--accent)}
+.info{display:flex;flex-direction:column;gap:14px;min-width:0}
+.when{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.when b{font-family:var(--display);font-weight:600;font-size:38px;line-height:1}
+.when span{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.fmt{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 10px}
+.info h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2;margin:0}
+.status{align-self:flex-start;font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--soft);color:var(--muted)}
+.status.s-aprovado{background:var(--ok-bg);color:var(--ok)}.status.s-ajuste{background:var(--warn-bg);color:var(--warn)}.status.s-recusado{background:var(--no-bg);color:var(--no)}
+details{border-top:1px solid var(--line);padding-top:12px}
+.legbox{border-top:1px solid var(--line);padding-top:12px}
+.leglbl{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+summary{cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);list-style:none}
+summary::-webkit-details-marker{display:none}
+.cap{white-space:pre-line;font-size:14.5px;margin-top:10px}
+.decide{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
+.btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;transition:transform .12s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.a[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.j[aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:#fff}
+.btn.r[aria-pressed="true"]{background:var(--no);border-color:var(--no);color:#fff}
+.adjust{display:grid;gap:8px;width:100%}
+.adjust label{font-size:13px;font-weight:700}
+.adjust textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:10px 12px;font:inherit;font-size:14px;resize:vertical}
+.saved{font-size:12px;color:var(--muted)}
+.mic{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border:1.5px dashed var(--accent);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;font-size:15px;font-weight:700;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:background .15s,color .15s,transform .15s}
+.mic svg{width:22px;height:22px;flex:none}
+.mic.on{background:var(--warn);border-color:var(--warn);border-style:solid;color:#fff;transform:scale(.98)}
+.mic.on .lbl::after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;border-radius:50%;background:#fff;animation:piscar 1s infinite}
+@keyframes piscar{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.mic.on .lbl::after{animation:none}}
+.mic-dica{font-size:12px;color:var(--muted);margin:-2px 0 0}
+.vids{margin:0 0 30px;display:grid;gap:14px;background:var(--soft,#F3EADF);border-radius:var(--r);padding:20px}.vids h3{font-size:20px;margin:0}.vlead{margin:0 0 4px;line-height:1.45}.arts-h{font-size:20px;margin:6px 0 16px}.vid{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--r);padding:18px 20px}.vid .when{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:var(--muted)}.vid .when b{color:var(--ink,#222);font-size:16px}.vid h4{margin:6px 0 8px;font-size:17px;line-height:1.3}.vid p{margin:0;line-height:1.45}.vid .tag{display:inline-block;font-weight:700;color:var(--accent);margin-right:6px}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:30px;text-align:center;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));z-index:5}
+.bar .in{max-width:1080px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar .t{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.bar .t.ok{color:var(--ok)}
+.prog{flex:1;min-width:120px;height:8px;border-radius:999px;background:var(--soft);overflow:hidden;display:flex}
+.prog i{height:100%}.prog .a{background:var(--ok)}.prog .j{background:var(--warn)}.prog .r{background:var(--no)}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#1F9D55;color:#fff;border-radius:999px;padding:10px 16px;font-weight:700;font-size:13px;text-decoration:none}
+.bn{display:grid;gap:26px}.bn h3{font-family:var(--display);font-weight:400;font-size:22px;margin:0 0 10px}
+.bn figure{margin:0 0 10px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}.bn img{display:block;width:100%;height:auto}
+.bnote{color:var(--muted);font-size:14px;margin:-10px 0 18px}
+footer{padding:36px 0 10px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media (max-width:480px){.lct{height:54px}.who small{display:none}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <img class="lct" src="img/f62ab75b589c14.png" alt="London Content Trends" width="140" height="74">
+    <div class="who"><img src="img/4d8ecc1915b908.jpg" alt="" width="46" height="46"><div><b>Ana Paula Faller</b><small>@draanapaulafaller</small></div></div>
+  </header>
+
+  <section class="hero" aria-labelledby="t" style="border-top:0">
+    <div class="eyebrow">Aprovação das artes · Instagram</div>
+    <h1 id="t">Artes de <em>dezembro e férias</em></h1>
+    <p>Programação de 01/12 a 15/01, cobrindo dezembro, o seu recesso de fim de ano e a semana da volta: 24 conteúdos às 7h30, no feed e nos stories. Veja como ficam no seu feed e, em cada um, toque em Aprovar, Pedir ajuste ou Recusar.</p>
+    <div class="steps"><span><i>1</i>Veja a arte (arraste para ver os slides)</span><span><i>2</i>Leia a legenda</span><span><i>3</i>Responda</span></div>
+  </section>
+
+  <section aria-labelledby="f-t">
+    <h2 id="f-t">Como fica o seu feed</h2>
+    <div class="feed" id="feed" aria-label="Prévia do perfil"></div>
+    <p class="feedcap">Toque numa arte para ir até ela.</p>
+  </section>
+
+  <section aria-labelledby="l-t">
+    <h2 id="l-t">Artes para aprovar</h2>
+    <div class="list" id="list"></div>
+  </section>
+
+  
+
+  <footer>London Content Trends</footer>
+</div>
+
+<div class="bar" role="status" aria-live="polite">
+  <div class="in">
+    <span class="t" id="barText"></span>
+    <div class="prog" aria-hidden="true"><i class="a" id="pa"></i><i class="j" id="pj"></i><i class="r" id="pr"></i></div>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener" hidden>Enviar minhas respostas no WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const PLAN_ID = "ana-paula-2026-12";
+const CLIENTE = "Ana Paula Faller";
+const MES = "Dezembro e férias";
+const POSTS = [{"id": "p1", "dia": 1, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "13 sinais de que a perimenopausa pode já ter começado.", "legenda": "13 sinais de que a perimenopausa pode já ter começado. 🔎\n\nA perimenopausa costuma começar anos antes da última menstruação, e muitos sinais passam despercebidos:\n\n1️⃣ ondas de calor e suores noturnos\n2️⃣ coceira na pele\n3️⃣ menstruação mais curta\n4️⃣ sensibilidade nas mamas\n5️⃣ infecções urinárias frequentes\n6️⃣ mais pelos no queixo\n7️⃣ ganho de gordura abdominal\n8️⃣ inchaço frequente\n9️⃣ falta de energia\n🔟 diminuição da libido\n1️⃣1️⃣ dificuldade de concentração e memória\n1️⃣2️⃣ paciência zero\n1️⃣3️⃣ sensação de vazio e desânimo\n\nQuantos você reconheceu? Me conta nos comentários. 💬\n\n📌 Salve e envie para uma amiga.\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Perimenopausa #Menopausa #Climatério"}, {"id": "p2", "dia": 3, "mes": 12, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Menopausa pode influenciar a saúde dos seus tendões?", "legenda": "Menopausa pode influenciar a saúde dos seus tendões? 🦴\n\nPode, sim. O estrogênio participa da produção de colágeno e da elasticidade dos tendões. Quando ele cai, muitas mulheres começam a sentir dores no ombro, no cotovelo, no quadril ou na planta do pé que antes não existiam.\n\nTendinites, ombro congelado e dor no calcanhar ficam mais comuns nessa fase.\n\nMovimento, fortalecimento muscular, boa alimentação e acompanhamento hormonal individualizado ajudam a proteger as articulações.\n\nSe as dores apareceram junto com as mudanças do ciclo, vale conversar sobre isso na consulta. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Menopausa #Tendinite #Climatério"}, {"id": "p3", "dia": 4, "mes": 12, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "TOP 3 erros que podem comprometer a eficácia da pílula", "legenda": "Você toma a pílula todos os dias. Mas será que está tomando corretamente? 💊\n\nPequenos descuidos podem comprometer a eficácia do anticoncepcional e aumentar o risco de uma gravidez não planejada.\n\n⚠️ Conheça 3 erros que merecem atenção:\n\n1️⃣ Esquecer comprimidos ou tomá-los com atraso: dependendo do tipo de pílula e do tempo de atraso, a proteção pode ser reduzida.\n\n2️⃣ Ignorar episódios de vômito ou diarreia intensa: essas situações podem prejudicar a absorção dos hormônios, especialmente quando ocorrem próximas à tomada.\n\n3️⃣ Usar medicamentos sem verificar possíveis interações: alguns medicamentos, como a rifampicina e determinados anticonvulsivantes, podem reduzir a eficácia da pílula.\n\nA eficácia do anticoncepcional depende também do uso correto!\n\nEm caso de esquecimento ou dúvida, consulte a bula do seu medicamento e converse com sua ginecologista. As orientações variam conforme a formulação utilizada.\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Anticoncepcional #Contracepção #Ginecologia"}, {"id": "p4", "dia": 7, "mes": 12, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Você sabe o que é idade vascular?", "legenda": "Você sabe o que é idade vascular? ❤️\n\nÉ a idade que os seus vasos sanguíneos aparentam ter, e ela pode ser bem diferente da idade do seu documento.\n\nPressão alta, colesterol elevado, glicemia alterada, tabagismo, sedentarismo e a queda do estrogênio na menopausa podem envelhecer as artérias mais rápido.\n\nA boa notícia é que dá para agir: exercício regular, alimentação equilibrada, sono de qualidade e acompanhamento dos exames fazem diferença real.\n\nCuidar do coração também é cuidar da saúde da mulher. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #SaúdeCardiovascular #Menopausa #Prevenção"}, {"id": "p5", "dia": 8, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Por que o risco cardiovascular aumenta após a menopausa?", "legenda": "Por que o risco cardiovascular aumenta após a menopausa? ❤️\n\nAntes da menopausa, o estrogênio ajuda a proteger os vasos sanguíneos. Quando ele cai, essa proteção diminui.\n\nNa prática, muitas mulheres percebem:\n✔️ aumento do colesterol LDL;\n✔️ pressão arterial mais alta;\n✔️ acúmulo de gordura na barriga;\n✔️ alterações na glicemia.\n\nAs doenças do coração são uma das principais causas de morte entre as mulheres, e muitas vezes chegam sem sintomas.\n\nPor isso, a consulta ginecológica nessa fase vai muito além dos hormônios. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #SaúdeCardiovascular #Menopausa #Climatério"}, {"id": "p6", "dia": 10, "mes": 12, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Secura vaginal não é um problema exclusivo de quem já entrou na menopausa.", "legenda": "Secura vaginal não é um problema exclusivo de quem já entrou na menopausa. 💧\n\nEla pode aparecer bem antes, por causa de:\n✔️ oscilações hormonais da perimenopausa;\n✔️ pós-parto e amamentação;\n✔️ alguns anticoncepcionais e antidepressivos;\n✔️ estresse e baixa libido;\n✔️ tratamentos oncológicos.\n\nArdência, coceira, desconforto na relação e infecções urinárias de repetição podem ser sinais.\n\nNão é frescura e não é algo que você precisa aguentar. Existem tratamentos hormonais e não hormonais eficazes. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #SecuraVaginal #SaúdeÍntima #Menopausa"}, {"id": "p7", "dia": 11, "mes": 12, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "6 coisas que uma mulher madura não deveria precisar justificar. leia a legenda.", "legenda": "6 coisas que uma mulher madura não deveria precisar justificar. ✨\n\n1️⃣ Dizer não sem dar explicações.\n2️⃣ Priorizar o próprio descanso.\n3️⃣ Cuidar da saúde, mesmo quando todos esperam que ela cuide dos outros primeiro.\n4️⃣ Investir em si mesma.\n5️⃣ Mudar de opinião, de rotina ou de caminho.\n6️⃣ Querer viver essa fase com prazer, energia e bem-estar.\n\nA maturidade traz algo precioso: saber o que faz bem e o que não cabe mais.\n\nQual dessas você mais precisava ler hoje? Me conta. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Mulher40Mais #Autocuidado #Maturidade"}, {"id": "p8", "dia": 14, "mes": 12, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Resistência à insulina: você pode ter mesmo sem estar acima do peso.", "legenda": "Resistência à insulina: você pode ter mesmo sem estar acima do peso. ⚖️\n\nEla acontece quando as células passam a responder menos à insulina, e o corpo precisa produzir cada vez mais para controlar a glicose.\n\nAlguns sinais que merecem atenção:\n✔️ gordura acumulada na barriga;\n✔️ vontade intensa de doce;\n✔️ cansaço e sono depois das refeições;\n✔️ manchas escuras no pescoço ou nas axilas;\n✔️ ciclos irregulares ou SOP.\n\nNa transição para a menopausa, o risco aumenta. Exames simples ajudam a identificar cedo, e hábitos bem orientados fazem muita diferença. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #ResistênciaÀInsulina #Menopausa #Prevenção"}, {"id": "p9", "dia": 15, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Escape de urina é normal após os 40?", "legenda": "Escape de urina é normal após os 40? 😳\n\nÉ comum, mas não é normal.\n\nPerder urina ao tossir, espirrar, rir ou fazer exercício costuma estar ligado ao enfraquecimento do assoalho pélvico, influenciado pelas gestações, pelos partos e pela queda hormonal da menopausa.\n\nE o mais importante: tem tratamento. Fisioterapia pélvica, mudanças de hábitos, tratamentos locais e, em alguns casos, outros recursos podem resolver ou melhorar muito.\n\nVocê não precisa conviver com isso. Fale sobre isso na sua consulta. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #IncontinênciaUrinária #AssoalhoPélvico #Menopausa"}, {"id": "p10", "dia": 17, "mes": 12, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Você tem preparado seu corpo para viver até os 80?", "legenda": "Você tem preparado seu corpo para viver até os 80? 🌿\n\nViver mais é uma conquista. Viver bem, com autonomia e disposição, é uma construção que começa agora.\n\nDepois dos 40, algumas escolhas pesam ainda mais no seu futuro:\n✔️ manter a massa muscular com treino de força;\n✔️ cuidar dos ossos antes que a perda apareça;\n✔️ acompanhar coração, glicemia e colesterol;\n✔️ dormir bem e controlar o estresse;\n✔️ atravessar a menopausa com acompanhamento, sem simplesmente aguentar.\n\nO seu corpo de 80 anos está sendo construído pelas decisões de hoje.\n\nMe conta aqui: qual desses cuidados você já começou? 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Longevidade #Menopausa #Mulher40Mais"}, {"id": "p11", "dia": 18, "mes": 12, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Seu anticoncepcional pode esconder a menopausa", "legenda": "Você pode estar na menopausa e não perceber. 💊\n\nO uso de anticoncepcionais hormonais pode mascarar algumas mudanças naturais do organismo, como alterações no ciclo menstrual e sintomas relacionados à transição menopausal.\n\nIsso acontece porque os hormônios presentes em determinados contraceptivos podem controlar o sangramento e amenizar manifestações dessa fase.\n\nMas atenção: não menstruar durante o uso do anticoncepcional não significa, necessariamente, que a menopausa chegou.\n\n🔎 Além disso, alguns exames hormonais podem ter sua interpretação comprometida pelo uso desses medicamentos.\n\nPor isso, a avaliação da menopausa deve considerar idade, histórico clínico, sintomas e método contraceptivo utilizado.\n\nSeu corpo pode estar passando por uma transição, mesmo que o seu ciclo não demonstre isso.\n\nConverse com sua ginecologista antes de interromper ou modificar seu anticoncepcional.\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Menopausa #Anticoncepcional #Perimenopausa"}, {"id": "p12", "dia": 21, "mes": 12, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Você sente que seus olhos estão mais secos?", "legenda": "Você sente que seus olhos estão mais secos? 👀\n\nArdência, sensação de areia, vermelhidão e incômodo com as telas podem ter relação com os hormônios.\n\nA queda do estrogênio e dos androgênios na perimenopausa e na menopausa interfere na produção da lágrima, e por isso o olho seco é bem mais comum nas mulheres depois dos 40.\n\nTelas, ar-condicionado e alguns medicamentos pioram o quadro.\n\nSe você se identificou, converse com sua ginecologista e com o oftalmologista: existem tratamentos que aliviam muito. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #OlhoSeco #Menopausa #Mulher40Mais"}, {"id": "p13", "dia": 22, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "A mulher que sempre deu conta de tudo agora se sente sobrecarregada por pequenas tarefas.", "legenda": "A mulher que sempre deu conta de tudo agora se sente sobrecarregada por pequenas tarefas. 🌅\n\nSe isso tem acontecido com você, não é fraqueza.\n\nNa perimenopausa, as oscilações hormonais podem afetar o sono, a energia, a memória e a paciência. Somadas à rotina de trabalho, casa, filhos e pais, tudo parece pesar mais.\n\nReconhecer essa fase é o primeiro passo para cuidar dela, com acompanhamento, descanso de verdade e menos cobrança.\n\nVocê não precisa dar conta de tudo sozinha. 💛\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Perimenopausa #SaúdeMental #Mulher40Mais"}, {"id": "p14", "dia": 28, "mes": 12, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Ferritina alta nem sempre significa excesso de ferro.", "legenda": "Ferritina alta nem sempre significa excesso de ferro. 🩸\n\nA ferritina é uma proteína que armazena o ferro, mas ela também sobe em outras situações, como inflamação, infecção, gordura no fígado, consumo de álcool e resistência à insulina.\n\nPor isso, tomar decisões apenas com base nesse número pode levar a interpretações erradas.\n\nA investigação costuma incluir outros exames, como a saturação da transferrina, e a avaliação do contexto de cada mulher.\n\nRecebeu um resultado alterado? Antes de se preocupar ou mudar a alimentação por conta própria, leve o exame para a sua consulta. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Ferritina #Exames #Ginecologia"}, {"id": "p15", "dia": 29, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O que acontece com o assoalho pélvico depois dos 40?", "legenda": "O que acontece com o assoalho pélvico depois dos 40? 🌸\n\nO assoalho pélvico é o conjunto de músculos que sustenta bexiga, útero e intestino. Com as gestações, os partos e a queda do estrogênio, ele tende a perder força e elasticidade.\n\nIsso pode aparecer como:\n✔️ escape de urina ao tossir, rir ou fazer exercício;\n✔️ sensação de peso na vagina;\n✔️ urgência para urinar;\n✔️ mudanças na vida sexual.\n\nEsses sinais são comuns, mas não são normais, e têm tratamento: fisioterapia pélvica, exercícios específicos e terapias locais.\n\nCuidar do assoalho pélvico é qualidade de vida. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #AssoalhoPélvico #Menopausa #SaúdeÍntima"}, {"id": "p16", "dia": 30, "mes": 12, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Depois dos 40, aprendi a não dar importância a 7 coisas. E isso mudou tudo.", "legenda": "Depois dos 40, aprendi a não dar importância a 7 coisas. E isso mudou tudo. 🌿\n\n1️⃣ À opinião de quem não conhece a minha história.\n2️⃣ Às rugas que contam o que eu vivi.\n3️⃣ Ao número da balança como medida do meu valor.\n4️⃣ À culpa por descansar.\n5️⃣ À comparação com outras mulheres.\n6️⃣ Ao medo de recomeçar.\n7️⃣ À ideia de que a menopausa é o fim de alguma coisa.\n\nO que eu passei a valorizar: saúde, energia, boas relações e tempo para mim.\n\nE você, o que deixou de pesar na sua vida depois dos 40? 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Mulher40Mais #Menopausa #Autocuidado"}, {"id": "p17", "dia": 4, "mes": 1, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "5 sintomas da perimenopausa que parecem outra coisa", "legenda": "5 sintomas da perimenopausa que parecem outra coisa. 🤔\n\nMuitas mulheres passam por vários médicos até entender que os sintomas têm origem hormonal:\n\n1️⃣ ansiedade e irritabilidade que surgiram do nada;\n2️⃣ insônia e despertares de madrugada;\n3️⃣ dores nas articulações;\n4️⃣ palpitações;\n5️⃣ esquecimentos e dificuldade de concentração.\n\nIsso não significa que tudo seja hormonal, mas essa possibilidade precisa ser considerada a partir dos 40.\n\nVocê já passou por isso? Me conta aqui. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Perimenopausa #Menopausa #Mulher40Mais"}, {"id": "p18", "dia": 5, "mes": 1, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Menopausa não é método contraceptivo enquanto não estiver confirmada.", "legenda": "Menopausa não é método contraceptivo enquanto não estiver confirmada. ⏰\n\nA menopausa só é confirmada depois de 12 meses seguidos sem menstruar, sem estar usando hormônios que mascarem o ciclo.\n\nAntes disso, mesmo com ciclos irregulares e meses sem menstruação, a ovulação ainda pode acontecer, e a gravidez também.\n\nPor isso, interromper a contracepção por conta própria nessa fase pode trazer surpresas.\n\nQuando parar o método? Essa decisão deve ser feita junto com a sua ginecologista, considerando a sua idade, os seus sintomas e o método que você usa. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Contracepção #Menopausa #Perimenopausa"}, {"id": "p19", "dia": 7, "mes": 1, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O envelhecimento dos ovários não começa na menopausa.", "legenda": "O envelhecimento dos ovários não começa na menopausa. ⏳\n\nA mulher nasce com todos os óvulos que vai ter na vida, e essa reserva diminui ano após ano, em quantidade e em qualidade.\n\nA partir dos 35 anos, esse processo se acelera. A menopausa é apenas o ponto final de uma transição que começou muito antes.\n\nEntender isso é importante para quem pensa em engravidar, para quem quer entender as mudanças do ciclo e para quem quer se preparar para a próxima fase com saúde.\n\nConhecer o seu corpo é o primeiro passo para decidir melhor. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Fertilidade #ReservaOvariana #Menopausa"}, {"id": "p20", "dia": 8, "mes": 1, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Seu coração dispara do nada? Nem sempre é ansiedade.", "legenda": "Seu coração dispara do nada? Nem sempre é ansiedade. 💓\n\nNa perimenopausa, as oscilações do estrogênio podem causar palpitações, aquela sensação de coração acelerado ou batendo fora do ritmo, muitas vezes à noite ou junto com os calorões.\n\nMas palpitação também pode ter outras causas, como tireoide, anemia, excesso de cafeína e alterações do próprio coração.\n\nPor isso, o sintoma merece avaliação, e não deve ser atribuído automaticamente à ansiedade.\n\nVocê já sentiu isso? Me conta aqui. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Palpitação #Perimenopausa #Menopausa"}, {"id": "p21", "dia": 11, "mes": 1, "dow": "Segunda", "fmt": "Carrossel", "hora": "7h30", "titulo": "Aos 40, a fertilidade diminui. Mas a contracepção ainda importa.", "legenda": "Aos 40, a fertilidade diminui. Mas a contracepção ainda importa. 💡\n\nMuitas mulheres param de se proteger achando que, depois dos 40, engravidar é quase impossível.\n\nMas enquanto a menopausa não estiver confirmada, a ovulação ainda pode acontecer, mesmo com ciclos irregulares. E a gravidez nessa fase pede ainda mais cuidado.\n\nDIU, implante, injeções, pílula ou preservativo: o melhor método depende do seu histórico, da sua saúde e do seu plano de vida.\n\nArraste para o lado e entenda. 👉\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Contracepção #Perimenopausa #Mulher40Mais"}, {"id": "p22", "dia": 12, "mes": 1, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Por que você começou a sentir mais frio do que antes?", "legenda": "Por que você começou a sentir mais frio do que antes? 🧣\n\nSentir frio com mais facilidade pode ter explicação.\n\nAlgumas causas comuns:\n✔️ alterações da tireoide, como o hipotireoidismo;\n✔️ anemia e ferro baixo;\n✔️ perda de massa muscular, que produz calor;\n✔️ oscilações hormonais da perimenopausa, que mexem com a regulação da temperatura;\n✔️ alimentação muito restrita.\n\nSe o frio veio acompanhado de cansaço, queda de cabelo, pele seca ou ganho de peso, vale investigar.\n\nVocê tem sentido mais frio ultimamente? Me conta. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Tireoide #Menopausa #Mulher40Mais"}, {"id": "p23", "dia": 14, "mes": 1, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Seu exame está normal. Mas você não está bem.", "legenda": "Seu exame está normal. Mas você não está bem. 🩺\n\nEssa é uma das queixas que mais escuto no consultório.\n\nCansaço, insônia, irritabilidade, queda da libido, ganho de peso, ondas de calor… e os exames voltam dentro da referência.\n\nNa perimenopausa, os hormônios oscilam muito de um dia para o outro, e um exame isolado nem sempre mostra o que está acontecendo. O diagnóstico é principalmente clínico: depende da sua história, dos seus sintomas e da sua idade.\n\nO que você sente importa. E merece ser ouvido. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Perimenopausa #Menopausa #Mulher40Mais"}, {"id": "p24", "dia": 15, "mes": 1, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Sua enxaqueca mudou depois dos 40?", "legenda": "Sua enxaqueca mudou depois dos 40? 🧠\n\nMuitas mulheres percebem que as crises ficaram mais frequentes, mais fortes ou passaram a aparecer perto da menstruação.\n\nIsso acontece porque as oscilações do estrogênio na perimenopausa funcionam como gatilho para a enxaqueca em quem já tem essa tendência.\n\nSono ruim, estresse, jejum prolongado e alguns anticoncepcionais também influenciam.\n\nAnotar quando as crises aparecem ajuda muito no diagnóstico. E o tratamento precisa ser individualizado, principalmente quando se pensa em hormônios.\n\nSua dor de cabeça merece atenção. 💬\n\n#DraAnaPaulaFaller #SaúdeDaMulher #Enxaqueca #Perimenopausa #Menopausa"}];   // [{id, dia, mes, dow, fmt, hora, titulo, legenda}]
+const ARTES = {"p1": ["img/db0eb742351bbc.jpg"], "p2": ["img/553ff62634ebfe.jpg"], "p3": ["img/b69210342532db.jpg"], "p4": ["img/d3dba2e275bd9b.jpg"], "p5": ["img/a76c175ad0c679.jpg"], "p6": ["img/7d047862b7449c.jpg"], "p7": ["img/1953f1319a3ae0.jpg"], "p8": ["img/4503a85a8e228d.jpg"], "p9": ["img/532fb38de3b75e.jpg"], "p10": ["img/a053fdc3e0a11f.jpg"], "p11": ["img/7f70e5915f2ccd.jpg"], "p12": ["img/3a5e7fa98c5d14.jpg"], "p13": ["img/67d2f2f07b40ae.jpg"], "p14": ["img/7fb72b2753bfe5.jpg"], "p15": ["img/12f3a30f59bc58.jpg"], "p16": ["img/56dca9c7109e14.jpg"], "p17": ["img/680f854bec41ce.jpg"], "p18": ["img/0badc04132bd99.jpg"], "p19": ["img/b75476851d5a74.jpg"], "p20": ["img/7290dbd6f077c2.jpg"], "p21": ["img/722f5781caceeb.jpg", "img/5e08c96f0c39b9.jpg", "img/94819623a4cfec.jpg", "img/6a719bedf27122.jpg", "img/1380be4acfb935.jpg"], "p22": ["img/8ba454fe31fdfc.jpg"], "p23": ["img/43e627349a74f0.jpg"], "p24": ["img/7e056e47bb69dc.jpg"]};   // {post_id: [dataURI...]}
+const ARTES_V = {"p1": "5cfba87b9653", "p2": "c034c7d8e6b5", "p3": "d27698a2898d", "p4": "26031b17d4cb", "p5": "bcc5c310c2b1", "p6": "7ca8c3255c0f", "p7": "133f733407d5", "p8": "e07ea0f3c7cd", "p9": "23adb8072538", "p10": "1892e8d0848f", "p11": "ec22e938fbc4", "p12": "a5c1fd36e86d", "p13": "9072b6e1e357", "p14": "66960a5387b0", "p15": "ae4ccd2fe6f2", "p16": "17ab05e5216f", "p17": "f34409c4c88a", "p18": "a22240a6a5fd", "p19": "caa6975c6275", "p20": "c6cd488c4876", "p21": "1d0b0131b43b", "p22": "3569ad2e576c", "p23": "b81088c63c20", "p24": "f1208e2a6e56"};
+const VIDEOS = [{"id": "natal", "quando": "24/12 · Quinta · 12h00", "fmt": "Feed + Stories", "titulo": "Feliz Natal", "tag": "Data especial ·", "aviso": "Post especial de Natal. Em breve enviaremos para você aprovar."}, {"id": "anonovo", "quando": "31/12 · Quinta · 12h00", "fmt": "Feed + Stories", "titulo": "Feliz Ano Novo", "tag": "Data especial ·", "aviso": "Post especial de Ano Novo. Em breve enviaremos para você aprovar."}];
+const STORIES = new Set([]); // posts que a cliente escolheu para STORIES (arte 9:16 inteira, sem corte) // posts que a cliente escolheu fazer em VÍDEO: só aviso, sem botões e fora da contagem // versão (hash) de cada arte: resposta de versão antiga não vale
+const LABEL = {aprovado:"Aprovada", ajuste:"Ajuste pedido", recusado:"Recusada"};
+const FALA = window.SpeechRecognition || window.webkitSpeechRecognition || null;  // voz → texto do próprio aparelho
+const KEY = "artes:" + PLAN_ID;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+let db = null, me = null;
+const pos = {};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dd = p => String(p.dia).padStart(2,"0") + "/" + String(p.mes).padStart(2,"0");
+const items = () => POSTS.filter(p => ARTES[p.id] && ARTES[p.id].length).sort((a,b) => POSTS.indexOf(a) - POSTS.indexOf(b));
+function cur(id){ const s = state[id] || {}; return (s.v && ARTES_V[id] && s.v !== ARTES_V[id]) ? {} : s; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+function renderFeed(){
+  const list = items().filter(p => !STORIES.has(p.id)).slice().reverse().slice(0, 9);  // stories não entram no feed
+  const cells = list.map(p => `<a href="#a-${p.id}" aria-label="${esc(p.titulo)}"><img src="${ARTES[p.id][0]}" alt=""><span class="dot ${cur(p.id).status ? "s-"+cur(p.id).status : ""}"></span></a>`);
+  while (cells.length < 9) cells.push('<div class="ph">seu feed</div>');
+  document.getElementById("feed").innerHTML = cells.join("");
+}
+function card(p){
+  const imgs = ARTES[p.id], n = imgs.length, k = pos[p.id] || 0, s = cur(p.id), st = s.status || "";
+  return `<article class="post" id="a-${p.id}">
+    <div><div class="slider${STORIES.has(p.id) ? " story" : ""}"><div class="track" style="transform:translateX(-${k*100}%)">${imgs.map((u,i) => `<img src="${u}" alt="${esc(p.titulo)}, ${i+1} de ${n}" loading="lazy">`).join("")}</div>
+      ${n > 1 ? `<button class="nav pv" type="button" data-s="${p.id}" data-d="-1" aria-label="Anterior">‹</button><button class="nav nx" type="button" data-s="${p.id}" data-d="1" aria-label="Próximo">›</button><span class="cnt">${k+1}/${n}</span>` : ""}</div>
+      ${n > 1 ? `<div class="dots">${imgs.map((_,i) => `<i class="${i===k?"on":""}"></i>`).join("")}</div>` : ""}</div>
+    <div class="info">
+      <div class="when"><b>${dd(p)}</b><span>${esc(p.dow)} · ${esc(p.hora || "")}</span><span class="fmt">${STORIES.has(p.id) ? "Stories" : esc(p.fmt)}</span></div>
+      <h3>${esc(p.titulo)}</h3>
+      <span class="status ${st ? "s-"+st : ""}">${st ? LABEL[st] : "A revisar"}</span>
+      ${STORIES.has(p.id) ? "" : `<div class="legbox"><div class="leglbl">Legenda</div><div class="cap">${esc(p.legenda)}</div></div>`}
+      <div class="decide" role="group" aria-label="Sua resposta">
+        <button class="btn a" type="button" data-act="aprovado" data-id="${p.id}" aria-pressed="${st==="aprovado"}">Aprovar</button>
+        <button class="btn j" type="button" data-act="ajuste" data-id="${p.id}" aria-pressed="${st==="ajuste"}">Pedir ajuste</button>
+        <button class="btn r" type="button" data-act="recusado" data-id="${p.id}" aria-pressed="${st==="recusado"}">Recusar</button>
+        <div class="adjust" ${st==="ajuste" ? "" : "hidden"}>
+          <label for="n-${p.id}">O que você quer mudar nesta arte?</label>
+          ${FALA ? `<button class="mic" type="button" data-mic="${p.id}" aria-label="Segure e fale o ajuste; ao soltar vira texto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+            <span class="lbl">Segure e fale o ajuste</span></button>
+          <p class="mic-dica">Ao soltar, sua fala vira texto aqui embaixo. Confira e toque em Salvar ajuste.</p>`
+          : `<p class="mic-dica">Dica: toque no microfone do teclado para falar em vez de digitar.</p>`}
+          <textarea id="n-${p.id}">${esc(s.nota || "")}</textarea>
+          <div><button class="btn j" type="button" data-note="${p.id}" aria-pressed="true">Salvar ajuste</button> <span class="saved" id="sv-${p.id}"></span></div>
+        </div>
+      </div>
+    </div></article>`;
+}
+function renderList(){
+  const box = document.getElementById("list"), list = items();
+  const drafts = {}; box.querySelectorAll("textarea").forEach(t => drafts[t.id] = t.value);
+  const open = new Set([...box.querySelectorAll("details[open]")].map(d => d.closest(".post").id));
+  // vídeos PRIMEIRO, em destaque: a cliente precisa ver logo que esses viram vídeo (Fabio, 27/10)
+  box.innerHTML = (VIDEOS.length ? `<div class="vids"><h3>Natal e Ano Novo</h3>
+      <p class="vlead">Estes posts especiais estão sendo preparados. Em breve enviaremos para você aprovar. Logo abaixo estão as artes da programação.</p>
+      ${VIDEOS.map(v => `<article class="vid" id="v-${v.id}">
+      <div class="when"><b>${esc(v.quando)}</b><span>${esc(v.fmt)}</span></div><h4>${esc(v.titulo)}</h4>
+      <p><span class="tag">${esc(v.tag)}</span>${esc(v.aviso)}</p></article>`).join("")}</div>` : "")
+    + (list.length ? list.map(card).join("") : '<div class="empty">As artes aparecem aqui assim que ficarem prontas.</div>');
+  Object.entries(drafts).forEach(([k,v]) => { const t = document.getElementById(k); if (t && v) t.value = v; });
+  open.forEach(id => { const d = document.querySelector(`#${id} details`); if (d) d.open = true; });
+}
+function summary(){
+  const L = [`Aprovação das artes · ${MES} · ${CLIENTE}`];
+  const group = (st, title) => { const ps = items().filter(p => cur(p.id).status === st); if (!ps.length) return;
+    L.push("", title); ps.forEach(p => { L.push(`• ${dd(p)} ${p.titulo}`); if (st === "ajuste" && cur(p.id).nota) L.push(`   Ajuste: ${cur(p.id).nota}`); }); };
+  group("aprovado","✅ Aprovadas"); group("ajuste","✏️ Ajustes"); group("recusado","❌ Recusadas");
+  return L.join("\n");
+}
+function renderBar(){
+  const list = items(), n = list.length || 1, c = {aprovado:0, ajuste:0, recusado:0};
+  list.forEach(p => { const s = cur(p.id).status; if (s) c[s]++; });
+  // % , "Clique em Concluir" e o botão Concluir vêm do shim.js do site (iguais em todas as páginas)
+  document.getElementById("barText").textContent = `${c.aprovado + c.ajuste + c.recusado} de ${list.length} respondidas`;
+  document.getElementById("pa").style.width = (c.aprovado/n*100) + "%";
+  document.getElementById("pj").style.width = (c.ajuste/n*100) + "%";
+  document.getElementById("pr").style.width = (c.recusado/n*100) + "%";
+  const wa = document.getElementById("wa");   // sem login as respostas não chegam ao nosso banco: manda o resumo pelo WhatsApp
+  wa.hidden = !(c.aprovado + c.ajuste + c.recusado);
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(summary());
+}
+function render(){ renderFeed(); renderList(); renderBar(); }
+
+async function decide(id, status, nota){
+  const next = {status, nota: status === "ajuste" ? (nota || "") : "", at: new Date().toISOString(), v: ARTES_V[id] || ""};
+  state = {...state, [id]: next}; save(); render();
+  const el = document.getElementById("sv-" + id);
+  if (!db) { if (el) el.textContent = "Salvo neste aparelho"; return; }
+  try { await db.collection("artes").doc(id).set({...next, by: me || null}); if (el) el.textContent = "Salvo"; }
+  catch (e) { if (el) el.textContent = "Salvo neste aparelho"; }
+}
+
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-act]");
+  if (a) { const id = a.dataset.id;
+    if (a.dataset.act === "ajuste") { state = {...state, [id]: {...cur(id), status:"ajuste", v: ARTES_V[id] || ""}}; save(); render(); const t = document.getElementById("n-"+id); if (t) t.focus(); return; }
+    decide(id, a.dataset.act); return; }
+  const n = e.target.closest("[data-note]");
+  if (n) { const id = n.dataset.note; decide(id, "ajuste", document.getElementById("n-"+id).value.trim()); return; }
+  const s = e.target.closest("[data-s]");
+  if (s) { const id = s.dataset.s, len = ARTES[id].length; pos[id] = ((pos[id] || 0) + Number(s.dataset.d) + len) % len; renderList(); }
+});
+
+// Ajuste por voz (Fabio, 11/11): segura, fala e ao soltar vira texto. Nenhum áudio é gravado nem enviado:
+// o próprio celular transcreve e só o texto entra na caixa. Toque rápido = liga, toque de novo = desliga.
+let fala = null;
+function pararFala(){ if (fala) { try { fala.rec.stop(); } catch (e) {} } }
+function iniciarFala(id, btn){
+  pararFala();
+  const rec = new FALA(); rec.lang = "pt-BR"; rec.continuous = true; rec.interimResults = true;
+  const caixa = () => document.getElementById("n-" + id);
+  const base = (caixa()?.value || "").trim();
+  let final = "";
+  const escrever = (parcial) => { const t = caixa(); if (t) t.value = [base, final, parcial].filter(Boolean).join(" ").replace(/\s+/g, " "); };
+  rec.onresult = ev => { let parcial = "";
+    for (let i = ev.resultIndex; i < ev.results.length; i++) { const r = ev.results[i];
+      if (r.isFinal) final = (final + " " + r[0].transcript).trim(); else parcial += r[0].transcript; }
+    escrever(parcial); };
+  const fim = () => { escrever(""); btn.classList.remove("on"); btn.querySelector(".lbl").textContent = "Segure e fale o ajuste"; if (fala && fala.rec === rec) fala = null; };
+  rec.onend = fim;
+  rec.onerror = ev => { fim(); if (ev.error === "not-allowed" || ev.error === "service-not-allowed")
+    alert("Para falar o ajuste, permita o uso do microfone. Ou toque no microfone do teclado."); };
+  fala = {rec, id, inicio: Date.now(), travado: false};
+  btn.classList.add("on"); btn.querySelector(".lbl").textContent = "Ouvindo… solte para terminar";
+  try { rec.start(); } catch (e) { fim(); }
+}
+document.addEventListener("pointerdown", e => { const b = e.target.closest("[data-mic]"); if (!b) return; e.preventDefault();
+  if (fala && fala.travado && fala.id === b.dataset.mic) { pararFala(); return; }
+  iniciarFala(b.dataset.mic, b); });
+["pointerup","pointercancel","pointerleave"].forEach(tipo => document.addEventListener(tipo, e => {
+  if (!fala || !e.target.closest || !e.target.closest("[data-mic]")) return;
+  if (tipo === "pointerup" && Date.now() - fala.inicio < 350) { fala.travado = true; return; }  // toque rápido: segue ouvindo
+  if (!fala.travado) pararFala(); }));
+document.addEventListener("contextmenu", e => { if (e.target.closest("[data-mic]")) e.preventDefault(); });
+
+render();
+(async () => {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const user = await window.claude.use("user");
+    if (user) { try { me = await user.id(); } catch (e) {} }
+    db = await window.claude.use("db");
+    renderBar();
+    if (!db) return;
+    db.collection("artes").onSnapshot(snap => {
+      let changed = false; const next = {...state};
+      snap.docs.forEach(d => { const v = d.data(); if (v && v.status) { next[d.id] = {status:v.status, nota:v.nota || "", at:v.at || "", v:v.v || ""}; changed = true; } });
+      if (changed) { state = next; save(); render(); }
+    });
+  } catch (e) {}
+})();
+</script>
