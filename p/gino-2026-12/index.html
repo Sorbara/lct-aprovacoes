@@ -1,0 +1,304 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script src="../shim.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ginoferty · Artes de Dezembro e férias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Página de aprovação das ARTES (genérica por cliente). Accent da marca da cliente via #8E2466. */
+:root{
+  --paper:#FAF8F6; --surface:#FFFFFF; --soft:#F6E9F1; --line:#E8E1DA; --ink:#2A2624; --muted:#6E6660;
+  --accent:#8E2466; --ok:#2F7A4F; --ok-bg:#E3F1E8; --warn:#A8620B; --warn-bg:#FBEEDC; --no:#A23B33; --no-bg:#F7E3E1;
+  --display:"Fraunces",Georgia,serif; --body:"Manrope","Helvetica Neue",Arial,sans-serif; --r:18px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#171412; --surface:#211D1A; --soft:#2C2622; --line:#38312C; --ink:#F2ECE6; --muted:#B4AAA1;
+  --ok:#7CC79A; --ok-bg:#1C2D23; --warn:#E9A957; --warn-bg:#33271A; --no:#E8857C; --no-bg:#35201E; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#171412; --surface:#211D1A; --soft:#2C2622; --line:#38312C; --ink:#F2ECE6; --muted:#B4AAA1;
+  --ok:#7CC79A; --ok-bg:#1C2D23; --warn:#E9A957; --warn-bg:#33271A; --no:#E8857C; --no-bg:#35201E; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 120px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.lct{height:74px;width:auto;mix-blend-mode:multiply}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .lct{filter:invert(1);mix-blend-mode:screen}}
+:root[data-theme="dark"] .lct{filter:invert(1);mix-blend-mode:screen}
+.who{display:flex;align-items:center;gap:12px;min-width:0}
+.who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.who b{display:block;font-size:14px}.who small{color:var(--muted);font-size:12px}
+.hero{padding:52px 0 34px;display:grid;gap:14px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,9vw,104px);line-height:.95;margin:0;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p{margin:0;max-width:58ch;color:var(--muted);font-size:16px}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.steps span{font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.steps i{font-style:normal;color:var(--accent);margin-right:6px}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4.4vw,40px);margin:0 0 22px}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:430px;margin:0 auto;border-radius:16px;overflow:hidden;background:var(--line)}
+.feed a{display:block;aspect-ratio:4/5;position:relative}
+.feed img{width:100%;height:100%;object-fit:cover;display:block}
+.feed .ph{background:var(--soft);display:grid;place-items:center;font-size:11px;color:var(--muted)}
+.feed .dot{position:absolute;right:6px;top:6px;width:13px;height:13px;border-radius:50%;border:2px solid #fff;background:#cfc7bf}
+.dot.s-aprovado{background:var(--ok)}.dot.s-ajuste{background:var(--warn)}.dot.s-recusado{background:var(--no)}
+.feedcap{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+.list{display:grid;gap:28px}
+.post{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;scroll-margin-top:20px}
+@media (max-width:820px){.post{grid-template-columns:1fr;padding:12px;gap:16px}}
+.slider{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#111}
+.track{display:flex;height:100%;transition:transform .3s ease}
+.track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover}
+.slider.story{aspect-ratio:9/16;max-height:640px;margin:0 auto}.slider.story .track img{object-fit:contain}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#222;font-size:20px;display:grid;place-items:center}
+.nav.pv{left:10px}.nav.nx{right:10px}
+.cnt{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;border-radius:999px;padding:2px 9px}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 0}.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--accent)}
+.info{display:flex;flex-direction:column;gap:14px;min-width:0}
+.when{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.when b{font-family:var(--display);font-weight:600;font-size:38px;line-height:1}
+.when span{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.fmt{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 10px}
+.info h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2;margin:0}
+.status{align-self:flex-start;font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--soft);color:var(--muted)}
+.status.s-aprovado{background:var(--ok-bg);color:var(--ok)}.status.s-ajuste{background:var(--warn-bg);color:var(--warn)}.status.s-recusado{background:var(--no-bg);color:var(--no)}
+details{border-top:1px solid var(--line);padding-top:12px}
+.legbox{border-top:1px solid var(--line);padding-top:12px}
+.leglbl{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+summary{cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);list-style:none}
+summary::-webkit-details-marker{display:none}
+.cap{white-space:pre-line;font-size:14.5px;margin-top:10px}
+.decide{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
+.btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;transition:transform .12s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.a[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.j[aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:#fff}
+.btn.r[aria-pressed="true"]{background:var(--no);border-color:var(--no);color:#fff}
+.adjust{display:grid;gap:8px;width:100%}
+.adjust label{font-size:13px;font-weight:700}
+.adjust textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:10px 12px;font:inherit;font-size:14px;resize:vertical}
+.saved{font-size:12px;color:var(--muted)}
+.mic{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border:1.5px dashed var(--accent);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;font-size:15px;font-weight:700;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:background .15s,color .15s,transform .15s}
+.mic svg{width:22px;height:22px;flex:none}
+.mic.on{background:var(--warn);border-color:var(--warn);border-style:solid;color:#fff;transform:scale(.98)}
+.mic.on .lbl::after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;border-radius:50%;background:#fff;animation:piscar 1s infinite}
+@keyframes piscar{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.mic.on .lbl::after{animation:none}}
+.mic-dica{font-size:12px;color:var(--muted);margin:-2px 0 0}
+.vids{margin:0 0 30px;display:grid;gap:14px;background:var(--soft,#F3EADF);border-radius:var(--r);padding:20px}.vids h3{font-size:20px;margin:0}.vlead{margin:0 0 4px;line-height:1.45}.arts-h{font-size:20px;margin:6px 0 16px}.vid{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--r);padding:18px 20px}.vid .when{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:var(--muted)}.vid .when b{color:var(--ink,#222);font-size:16px}.vid h4{margin:6px 0 8px;font-size:17px;line-height:1.3}.vid p{margin:0;line-height:1.45}.vid .tag{display:inline-block;font-weight:700;color:var(--accent);margin-right:6px}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:30px;text-align:center;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));z-index:5}
+.bar .in{max-width:1080px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar .t{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.bar .t.ok{color:var(--ok)}
+.prog{flex:1;min-width:120px;height:8px;border-radius:999px;background:var(--soft);overflow:hidden;display:flex}
+.prog i{height:100%}.prog .a{background:var(--ok)}.prog .j{background:var(--warn)}.prog .r{background:var(--no)}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#1F9D55;color:#fff;border-radius:999px;padding:10px 16px;font-weight:700;font-size:13px;text-decoration:none}
+.bn{display:grid;gap:26px}.bn h3{font-family:var(--display);font-weight:400;font-size:22px;margin:0 0 10px}
+.bn figure{margin:0 0 10px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}.bn img{display:block;width:100%;height:auto}
+.bnote{color:var(--muted);font-size:14px;margin:-10px 0 18px}
+footer{padding:36px 0 10px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media (max-width:480px){.lct{height:54px}.who small{display:none}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <img class="lct" src="img/f62ab75b589c14.png" alt="London Content Trends" width="140" height="74">
+    <div class="who"><img src="img/e707487d4a7b4a.jpg" alt="" width="46" height="46"><div><b>Ginoferty</b><small>@ginofertyclinica</small></div></div>
+  </header>
+
+  <section class="hero" aria-labelledby="t" style="border-top:0">
+    <div class="eyebrow">Aprovação das artes · Instagram</div>
+    <h1 id="t">Artes de <em>dezembro e férias</em></h1>
+    <p>Programação de 01/12 a 13/01, cobrindo dezembro, o recesso de fim de ano e a semana da volta: 26 conteúdos prontos, todos às 7h30, no feed e nos stories. Veja como ficam no seu feed e, em cada um, toque em Aprovar, Pedir ajuste ou Recusar.</p>
+    <div class="steps"><span><i>1</i>Veja a arte (arraste para ver os slides)</span><span><i>2</i>Leia a legenda</span><span><i>3</i>Responda</span></div>
+  </section>
+
+  <section aria-labelledby="f-t">
+    <h2 id="f-t">Como fica o seu feed</h2>
+    <div class="feed" id="feed" aria-label="Prévia do perfil"></div>
+    <p class="feedcap">Toque numa arte para ir até ela.</p>
+  </section>
+
+  <section aria-labelledby="l-t">
+    <h2 id="l-t">Artes para aprovar</h2>
+    <div class="list" id="list"></div>
+  </section>
+
+  
+
+  <footer>London Content Trends</footer>
+</div>
+
+<div class="bar" role="status" aria-live="polite">
+  <div class="in">
+    <span class="t" id="barText"></span>
+    <div class="prog" aria-hidden="true"><i class="a" id="pa"></i><i class="j" id="pj"></i><i class="r" id="pr"></i></div>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener" hidden>Enviar minhas respostas no WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const PLAN_ID = "gino-2026-12";
+const CLIENTE = "Ginoferty";
+const MES = "Dezembro e férias";
+const POSTS = [{"id": "p1", "dia": 1, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Fertilidade é planejamento, ciência e esperança. Cada história merece um cuidado individualizado.", "legenda": "Cuidar da fertilidade também é olhar para o futuro com informação e consciência. 🌷\n\nNão existe uma única jornada para todos. Idade, histórico, exames, hábitos e objetivos fazem parte de uma avaliação que precisa ser individualizada.\n\nCom acompanhamento adequado, é possível entender melhor o seu momento reprodutivo e tomar decisões mais conscientes sobre os próximos passos. ✨\n\nPorque planejar também é uma forma de cuidar de si.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Planejamento #SaúdeReprodutiva"}, {"id": "p2", "dia": 2, "mes": 12, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Nem todo óvulo coletado está pronto para ser fertilizado.", "legenda": "Nem todo óvulo coletado está pronto para ser fertilizado. 🔬\n\nNa coleta, são aspirados os óvulos dos folículos estimulados. Mas, para ser fertilizado, o óvulo precisa ter chegado à fase certa de maturação, chamada de metáfase II.\n\nPor isso, é comum que o número de óvulos maduros seja menor que o número de óvulos coletados. Isso faz parte do processo e é avaliado pelo laboratório logo após a coleta.\n\nEntender cada etapa ajuda a acompanhar o tratamento com mais tranquilidade e com expectativas mais realistas.\n\n📌 Salve este post para lembrar na hora da coleta.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #ColetaDeÓvulos"}, {"id": "p3", "dia": 3, "mes": 12, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O anticoncepcional pode esconder um problema de fertilidade?", "legenda": "O anticoncepcional pode esconder um problema de fertilidade? 💊\n\nO anticoncepcional não causa infertilidade. Mas, enquanto a mulher usa, ele regula o sangramento e pode aliviar sintomas como cólica forte, acne e ciclos irregulares.\n\nPor isso, algumas condições, como a síndrome dos ovários policísticos e a endometriose, podem ficar sem diagnóstico até o momento em que o anticoncepcional é suspenso para tentar engravidar.\n\nSe você pretende engravidar nos próximos meses, uma avaliação antes de parar o anticoncepcional ajuda a chegar nesse momento com mais informação.\n\n📌 Salve e envie para uma amiga que está pensando em parar a pílula.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Anticoncepcional #Tentantes"}, {"id": "p4", "dia": 4, "mes": 12, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O embrião pode se desenvolver bem no início e parar depois.", "legenda": "O embrião pode se desenvolver bem no início e parar depois. 🧬\n\nNa fertilização in vitro, os embriões são acompanhados dia a dia no laboratório. Alguns se dividem bem nos primeiros dias e, mesmo assim, param de evoluir antes de chegar ao estágio de blastocisto.\n\nNa maioria das vezes, isso está ligado a alterações cromossômicas do próprio embrião, que só aparecem quando ele passa a depender do seu próprio material genético. Por isso, a parada não significa que algo foi feito de errado.\n\nCada etapa traz informações importantes para entender o caso e planejar os próximos passos.\n\nFicou com alguma dúvida? Deixe aqui nos comentários. 👇\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #Embrião"}, {"id": "p5", "dia": 8, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O que esses 5 alimentos têm a ver com a qualidade dos espermatozoides?", "legenda": "O que esses 5 alimentos têm a ver com a qualidade dos espermatozoides? 🥜🐟🍊\n\nNozes, semente de abóbora, salmão, laranja e cenoura são fontes de nutrientes como ômega-3, zinco, vitamina C e antioxidantes, que participam da produção e da proteção dos espermatozoides.\n\nUma alimentação equilibrada, junto com sono, atividade física, controle do peso e longe do cigarro e do excesso de álcool, contribui para a saúde reprodutiva masculina.\n\nMas atenção: nenhum alimento, sozinho, resolve uma alteração no espermograma. Se o casal está tentando engravidar sem sucesso, o homem também precisa ser avaliado.\n\n📌 Salve e envie para ele. 💙\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FertilidadeMasculina #Alimentação"}, {"id": "p6", "dia": 9, "mes": 12, "dow": "Quarta", "fmt": "Carrossel", "hora": "7h30", "titulo": "Dois casais com o mesmo diagnóstico podem precisar de tratamentos completamente diferentes.", "legenda": "Dois casais com o mesmo diagnóstico podem precisar de tratamentos completamente diferentes. 💜\n\nNa reprodução humana, o diagnóstico é só o ponto de partida. Idade, reserva ovariana, qualidade dos espermatozoides, tempo de tentativa e histórico de saúde mudam o caminho de cada casal.\n\nPor isso não existe tratamento padrão: o que deu certo para um casal pode não ser a melhor opção para outro.\n\nArraste para o lado e entenda por que cada caso precisa de um plano próprio. 👉\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #TratamentoIndividualizado"}, {"id": "p7", "dia": 10, "mes": 12, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Você não precisa transformar cada mês em uma contagem regressiva.", "legenda": "Você não precisa transformar cada mês em uma contagem regressiva. 🗓️\n\nQuando a gravidez demora, é comum que o ciclo vire um calendário de espera: dias férteis, sintomas, testes e expectativa. E isso cansa, emocionalmente e no relacionamento.\n\nCuidar da saúde emocional faz parte do caminho. Buscar informação, conversar com o parceiro ou parceira e ter acompanhamento profissional ajudam a atravessar essa fase com mais leveza.\n\nE, se as tentativas já passaram de 12 meses, ou de 6 meses depois dos 35 anos, vale procurar uma avaliação. Entender o que está acontecendo traz direção.\n\nVocê não está sozinha nessa jornada. 💜\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Tentantes #SaúdeEmocional"}, {"id": "p8", "dia": 14, "mes": 12, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "É possível ovular antes da coleta de óvulos?", "legenda": "É possível ovular antes da coleta de óvulos? ⏰\n\nPode acontecer, mas é raro, e a equipe trabalha para evitar.\n\nDurante a estimulação, são usadas medicações que impedem a ovulação antes da hora. A coleta é marcada com horário preciso, cerca de 34 a 36 horas depois da injeção que finaliza o amadurecimento dos óvulos.\n\nPor isso, seguir o horário das medicações à risca é tão importante. Qualquer dúvida no meio do caminho, fale com a sua equipe na hora.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #ColetaDeÓvulos"}, {"id": "p9", "dia": 15, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Como a genética auxilia nos tratamentos de fertilidade?", "legenda": "A genética pode ser uma grande aliada nos tratamentos de fertilidade. 🧬✨\n\nEla ajuda a identificar alterações genéticas que podem afetar a fertilidade, além de contribuir para avaliar embriões em tratamentos de reprodução assistida e reduzir o risco de transmissão de algumas doenças genéticas.\n\nEm casos específicos, exames genéticos podem auxiliar o médico a entender melhor o histórico reprodutivo do casal e personalizar a estratégia de tratamento.\n\n💙 Genética e reprodução assistida: informação que ajuda a tomar decisões mais seguras e individualizadas.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Genética #FIV"}, {"id": "p10", "dia": 16, "mes": 12, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Ela achava que era perimenopausa. Era gravidez.", "legenda": "Ela achava que era perimenopausa. Era gravidez. 💙\n\nDepois dos 40, ciclos irregulares, cansaço e mudanças de humor costumam ser associados logo à perimenopausa. Mas, enquanto a menstruação ainda acontece, a ovulação também pode acontecer, e a gravidez continua possível, mesmo com menos frequência.\n\nPor isso, atraso menstrual nessa fase merece um teste de gravidez e uma conversa com o médico, e não só a suposição de que é a menopausa chegando.\n\nInformação também é cuidado. 💜\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Perimenopausa #Gravidez"}, {"id": "p11", "dia": 17, "mes": 12, "dow": "Quinta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Por que dois embriões semelhantes têm destinos diferentes?", "legenda": "Por que dois embriões semelhantes têm destinos diferentes? 🔬\n\nDois embriões podem ter a mesma aparência no laboratório e, mesmo assim, um implantar e o outro não. Isso acontece porque a avaliação visual, chamada de morfologia, mostra a forma e o ritmo de desenvolvimento, mas não mostra tudo.\n\nA carga cromossômica de cada embrião, o momento da transferência e a receptividade do endométrio também fazem parte da equação. Em alguns casos, o teste genético dos embriões pode trazer informações a mais.\n\nCada embrião é único, e cada transferência também. 💜\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #Embrião"}, {"id": "p12", "dia": 18, "mes": 12, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Tomar multivitamínicos aumenta as chances de engravidar?", "legenda": "Quando a gravidez não acontece no tempo esperado, é comum começar a procurar tudo o que poderia dar uma “ajudinha”. E os suplementos costumam entrar rapidamente nessa lista.\n\nMas multivitamínico não é um tratamento para infertilidade e, sozinho, não garante aumento das chances de gravidez.\n\nAlguns nutrientes são importantes para a saúde reprodutiva e para preparar o organismo para uma futura gestação. O ácido fólico, por exemplo, é recomendado no período pré-concepcional. Já outras suplementações podem ser indicadas quando existe deficiência ou uma necessidade específica.\n\nPor isso, mais vitaminas nem sempre significam mais fertilidade. A suplementação precisa considerar alimentação, exames, histórico de saúde e o momento reprodutivo de cada mulher.\n\n💗 Está tentando engravidar? Antes de montar sua própria combinação de suplementos, converse com seu médico sobre o que realmente faz sentido para você.\n\nGinoferty #Fertilidade #Tentantes #SaudeReprodutiva #PreConcepcao"}, {"id": "p13", "dia": 21, "mes": 12, "dow": "Segunda", "fmt": "Carrossel", "hora": "7h30", "titulo": "5 exames importantes na investigação da infertilidade", "legenda": "Neste carrossel, reunimos alguns dos exames que podem fazer parte dessa investigação.\n\nArraste para o lado, salve este conteúdo e compartilhe com quem precisa dessas informações.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Infertilidade #Exames"}, {"id": "p14", "dia": 22, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O que acontece quando a resposta ovariana é diferente da esperada?", "legenda": "Às vezes, durante a estimulação ovariana, os ovários não respondem como o esperado. 💜\n\nPode ser uma resposta menor, com menos folículos do que o previsto, ou uma resposta maior, com muitos folículos ao mesmo tempo. As duas situações são conhecidas pela equipe e têm conduta.\n\nIdade, reserva ovariana, dose e tipo de medicação e características de cada organismo influenciam esse resultado. Por isso, a estimulação é acompanhada de perto, com ultrassons e exames, e pode ser ajustada ao longo do ciclo.\n\nUma resposta diferente não significa o fim do caminho. Ela traz informações importantes para planejar os próximos passos com mais precisão.\n\nFicou com alguma dúvida sobre a estimulação? Deixe aqui nos comentários. 👇\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #EstimulaçãoOvariana"}, {"id": "p15", "dia": 23, "mes": 12, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Você já engravidou antes. Por que agora não consegue?", "legenda": "Você já engravidou antes. Por que agora não consegue? 💭\n\nEssa situação tem nome: infertilidade secundária. Ela acontece quando o casal já teve uma gestação e, depois, encontra dificuldade para engravidar de novo.\n\nAlgumas causas possíveis:\n• mudanças na reserva ovariana com o passar do tempo;\n• alterações no útero ou nas trompas após partos, cirurgias ou infecções;\n• alterações na qualidade dos espermatozoides;\n• mudanças de peso, de hormônios ou de saúde geral.\n\nTer engravidado antes não descarta uma investigação agora. Se as tentativas passaram de 12 meses, ou de 6 meses depois dos 35 anos, vale procurar avaliação.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #InfertilidadeSecundária #Tentantes"}, {"id": "p16", "dia": 28, "mes": 12, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Teratozoospermia e baixa reserva ovariana: ainda é possível engravidar?", "legenda": "Teratozoospermia e baixa reserva ovariana: ainda é possível engravidar? 💜\n\nQuando o casal recebe dois diagnósticos ao mesmo tempo, é natural achar que as chances acabaram. Mas não é bem assim.\n\nA teratozoospermia indica uma porcentagem maior de espermatozoides com formato alterado. A baixa reserva ovariana indica menos óvulos disponíveis. Cada um tem estratégias próprias, e a reprodução assistida consegue lidar com os dois, por exemplo, com a FIV e a seleção de espermatozoides para a ICSI.\n\nO mais importante é avaliar o casal como um todo: idade, exames e histórico. É assim que se define o melhor caminho para cada caso.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #FertilidadeMasculina"}, {"id": "p17", "dia": 29, "mes": 12, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Quando a inseminação artificial é indicada?", "legenda": "A inseminação artificial pode ser uma alternativa em diferentes situações, mas a indicação depende da avaliação individual do casal. 🌷\n\nEla pode ser considerada, por exemplo, em alguns casos de infertilidade sem causa aparente, alterações leves nos espermatozoides, dificuldade para engravidar relacionada à ovulação ou quando é necessário utilizar sêmen de doador.\n\nO mais importante é entender que não existe um único tratamento ideal para todos. A escolha depende da idade, do histórico, dos exames e das características de cada caso. 🧬\n\nNa Ginoferty, cada história é avaliada de forma individualizada para definir o caminho mais adequado.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #InseminaçãoArtificial #Tentantes"}, {"id": "p18", "dia": 30, "mes": 12, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Quando o planejamento de um segundo filho deve começar antes do primeiro?", "legenda": "Pensar no segundo filho também é planejar a fertilidade. 👶\n\nMuitos casais começam a pensar no próximo filho quando o primeiro ainda é pequeno. E é justamente aí que vale olhar para o tempo: a idade influencia a reserva e a qualidade dos óvulos, e alguns tratamentos e condições de saúde podem mudar a fertilidade com o passar dos anos.\n\nPara quem fez tratamento na primeira gestação, conversar sobre os próximos passos, como embriões congelados ou preservação de óvulos, pode fazer toda a diferença.\n\nPlanejar com antecedência não é pressa. É ter opções no momento em que a família decidir crescer.\n\nVocês já começaram a pensar no segundo filho? Conta pra gente. 💜\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #SegundoFilho #Planejamento"}, {"id": "p19", "dia": 4, "mes": 1, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Ter muitos óvulos significa ter bons embriões?", "legenda": "Ter muitos óvulos significa ter bons embriões? 🧬\n\nNão necessariamente. Um número maior de óvulos aumenta as oportunidades, mas o que define o resultado é a qualidade.\n\nNem todos os óvulos coletados estão maduros, nem todos fertilizam e nem todos os embriões chegam ao estágio de blastocisto. A idade da mulher é um dos fatores que mais influenciam essa qualidade.\n\nQuantidade e qualidade andam juntas, e é a avaliação de cada caso que mostra o que esperar.\n\nFicou com alguma dúvida? Deixe aqui nos comentários. 👇\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #Óvulos"}, {"id": "p20", "dia": 5, "mes": 1, "dow": "Terça", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Por que embriões não implantam?", "legenda": "Essa é uma das dúvidas mais difíceis e frustrantes para quem está tentando engravidar, especialmente após um tratamento de fertilização in vitro.\n\nA implantação embrionária é um processo complexo que depende de vários fatores. Nem sempre um embrião de boa qualidade consegue se implantar, e isso não significa que não haverá sucesso nas próximas tentativas.\n\nEntre as possíveis causas estão alterações genéticas do embrião, problemas na receptividade do endométrio, fatores imunológicos, alterações uterinas e até questões que a medicina ainda não consegue explicar completamente.\n\nPor isso, quando a implantação não acontece, é fundamental uma investigação cuidadosa para identificar possíveis fatores envolvidos e definir a melhor estratégia para os próximos passos.\n\nCada caso é único, e entender as possíveis causas é parte importante do caminho para aumentar as chances de uma gestação bem-sucedida.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #Implantação"}, {"id": "p21", "dia": 6, "mes": 1, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Progesterona baixa no dia da transferência: é motivo para preocupação?", "legenda": "Progesterona baixa no dia da transferência: é motivo para preocupação? 🤔\n\nA progesterona prepara o endométrio para receber o embrião e ajuda a manter a gestação no início. Por isso, em muitos protocolos, ela é dosada perto da transferência.\n\nQuando o valor vem abaixo do esperado, isso não significa que a transferência está perdida. Em geral, a equipe ajusta a dose ou a forma de reposição para garantir o suporte adequado.\n\nEsse acompanhamento é justamente para isso: identificar e corrigir antes, com segurança.\n\nSe você está em tratamento e recebeu esse resultado, converse com sua equipe antes de tirar conclusões. 💜\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #TransferênciaEmbrionária"}, {"id": "p22", "dia": 7, "mes": 1, "dow": "Quinta", "fmt": "Carrossel", "hora": "7h30", "titulo": "AMH baixo significa que não posso engravidar?", "legenda": "➡️ Neste carrossel, explicamos o que o AMH realmente indica, quais são suas limitações e por que esse exame não deve ser interpretado isoladamente.\n\nDeslize para o lado e entenda melhor o que esse resultado significa para você.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #AMH #ReservaOvariana"}, {"id": "p23", "dia": 8, "mes": 1, "dow": "Sexta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "O que é um blastocisto?", "legenda": "O blastocisto é uma fase importante do desenvolvimento do embrião, que acontece geralmente por volta do 5º ao 6º dia após a fecundação. 🧬\n\nNesse estágio, o embrião já passou por várias divisões celulares e apresenta uma estrutura mais organizada, formada por diferentes grupos de células.\n\n🔬 Quais são essas estruturas?\n\n- Massa celular interna: dará origem ao bebê.\n- Trofoblasto: camada de células que participa da formação da placenta.\n- Cavidade interna: espaço preenchido por líquido que caracteriza o blastocisto.\n\nPor que o blastocisto é importante na FIV?\n\nNa fertilização in vitro, os embriões podem ser acompanhados em laboratório durante os primeiros dias de desenvolvimento. Quando chegam ao estágio de blastocisto, podem ser avaliados para determinar quais apresentam características adequadas para a transferência ou para congelamento.\n\nEm alguns casos, também é possível realizar a biópsia embrionária para teste genético, quando indicada.\n\n🌷 E chegar ao estágio de blastocisto não significa, sozinho, que haverá gravidez. A implantação depende de diversos fatores, como a qualidade embrionária, o endométrio e as características individuais da paciente.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #FIV #Blastocisto"}, {"id": "p24", "dia": 11, "mes": 1, "dow": "Segunda", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Como funciona a vitrificação de óvulos?", "legenda": "A vitrificação de óvulos é uma técnica de congelamento ultrarrápido que permite preservar os óvulos para uma tentativa de gravidez no futuro. 🧬❄️\n\nDe forma simples, funciona assim:\n\n1. 💉 Estimulação ovariana: a paciente utiliza medicamentos para estimular o desenvolvimento de vários óvulos.\n2. 🔬 Coleta: os óvulos são retirados dos ovários por meio de um procedimento realizado sob sedação.\n3. ❄️ Vitrificação: os óvulos maduros são preparados com substâncias crioprotetoras e congelados rapidamente, reduzindo a formação de cristais de gelo.\n4. 🧊 Armazenamento: ficam preservados em tanques de nitrogênio líquido até o momento de serem utilizados.\n5. 🌱 Uso futuro: quando chegar o momento, os óvulos são descongelados e, se estiverem viáveis, fertilizados em laboratório, geralmente por ICSI.\n\nA vitrificação não garante uma gravidez, mas é uma importante estratégia de preservação da fertilidade, especialmente quando realizada em uma idade em que a qualidade dos óvulos ainda é mais favorável.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #CongelamentoDeÓvulos #Vitrificação"}, {"id": "p25", "dia": 12, "mes": 1, "dow": "Terça", "fmt": "Carrossel", "hora": "7h30", "titulo": "Como o embrião se implanta no útero?", "legenda": "Entender como a implantação acontece também ajuda a compreender melhor a fertilidade e alguns dos desafios da reprodução assistida.\n\nArraste para o lado e entenda, passo a passo, como esse processo acontece.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Implantação #Gravidez"}, {"id": "p26", "dia": 13, "mes": 1, "dow": "Quarta", "fmt": "Feed + Stories", "hora": "7h30", "titulo": "Quando indicar ovodoação?", "legenda": "A ovodoação pode ser indicada quando os óvulos da própria paciente apresentam baixa quantidade ou qualidade, reduzindo as chances de uma gestação com óvulos próprios.\n\nAlgumas situações em que pode ser considerada:\n\n🧬 Alterações genéticas que podem ser transmitidas aos filhos.\n🌸 Falência ovariana ou menopausa precoce.\n🔬 Baixa reserva ovariana associada a tentativas anteriores sem sucesso.\n👩‍🦳 Idade materna avançada, dependendo da avaliação individual.\n💔 Falhas repetidas de tratamentos de fertilização in vitro, especialmente quando há suspeita de fator relacionado aos óvulos.\n\nA indicação é sempre individualizada, após avaliação médica e análise do histórico reprodutivo do casal.\n\n#Ginoferty #Fertilidade #ReproduçãoHumana #Ovodoação #FIV"}];   // [{id, dia, mes, dow, fmt, hora, titulo, legenda}]
+const ARTES = {"p1": ["img/78464e15c35d69.jpg"], "p2": ["img/34ccce46cb86b2.jpg"], "p3": ["img/d1c994ad5cf1f7.jpg"], "p4": ["img/95f48bc5962ea2.jpg"], "p5": ["img/aa0826b1d81dde.jpg"], "p6": ["img/3b136677ec0d89.jpg", "img/a991f159db6e92.jpg", "img/2bd8b5451dc2a0.jpg", "img/ed4de87cabb0e1.jpg", "img/571c0d2c4902c9.jpg", "img/21136d3f9048f3.jpg", "img/4ff0bca481d59a.jpg", "img/8f5892536b165c.jpg"], "p7": ["img/8731c099170678.jpg"], "p8": ["img/b83b8fefc0e9d1.jpg"], "p9": ["img/3a5f7d0f828d53.jpg"], "p10": ["img/101809d62790db.jpg"], "p11": ["img/d78cfb07d716ea.jpg"], "p12": ["img/0a576ba7f3619e.jpg"], "p13": ["img/7334b4c86b090f.jpg", "img/a78d452668b00e.jpg", "img/6d9dd6493b80c0.jpg", "img/6368d16306e8b6.jpg", "img/c638fba608fea3.jpg", "img/a874337e1739bc.jpg", "img/87c6a9a735e98b.jpg"], "p14": ["img/4066c174abf595.jpg"], "p15": ["img/51d3ecbb52cd3f.jpg"], "p16": ["img/c8d179e6eeaf7f.jpg"], "p17": ["img/4346d8d63edef4.jpg"], "p18": ["img/ca4ffc454d0303.jpg"], "p19": ["img/2e13601d66f1e6.jpg"], "p20": ["img/c2e18bf4fd54a9.jpg"], "p21": ["img/54ef4f2d951e61.jpg"], "p22": ["img/6b67a2213d0ad8.jpg", "img/bb5615bc18bcc9.jpg", "img/856fc56eb0cb7c.jpg", "img/c8a82cbab739e6.jpg", "img/1bbb79a19c0deb.jpg", "img/c43d4abd162509.jpg", "img/c4a02d50092d43.jpg"], "p23": ["img/7840cad8e91336.jpg"], "p24": ["img/f7cad2efab1658.jpg"], "p25": ["img/859dceb2806de9.jpg", "img/c1a4805c50c9a5.jpg", "img/44999ebd20ec6d.jpg", "img/51b5e122381734.jpg", "img/7d86bf6c7465c0.jpg", "img/88908102f8177d.jpg", "img/f05b48a52b617f.jpg", "img/c88e9e732fcee2.jpg"], "p26": ["img/c1bdcd3a0c18e3.jpg"]};   // {post_id: [dataURI...]}
+const ARTES_V = {"p1": "bfa8927b63f6", "p2": "cda80332f6df", "p3": "679df8313f87", "p4": "e96ebc4bd833", "p5": "d06bbda154b9", "p6": "f75bd1521103", "p7": "abf5c20fbd71", "p8": "b23618518295", "p9": "00cd7e2b03f7", "p10": "278621795996", "p11": "536d09814161", "p12": "0ded43d849ea", "p13": "4a056c39d96f", "p14": "0d5659ef6406", "p15": "3243d1d4cec9", "p16": "8d1398c7e06d", "p17": "82e18d91493b", "p18": "e5d86ace0108", "p19": "75e62af3a6a9", "p20": "99bc29744ac1", "p21": "b0a003abdb9f", "p22": "0a842bab7dc2", "p23": "a4afbe428270", "p24": "50e1fc09b983", "p25": "9c4884e266b0", "p26": "a398ef53248c"};
+const VIDEOS = [{"id": "gina", "quando": "07/12 · Segunda · 7h30", "fmt": "Reels", "titulo": "Gina responde: o bebê de uma FIV pode ter o DNA de três pessoas?", "tag": "Já programado ·", "aviso": "O vídeo da Gina deste dia já está agendado. Não precisa aprovar aqui."}, {"id": "natal", "quando": "25/12 · Sexta", "fmt": "Feed + Stories", "titulo": "Feliz Natal", "tag": "Data especial ·", "aviso": "Arte especial de Natal em criação. Enviamos para você aprovar à parte."}, {"id": "anonovo", "quando": "01/01 · Sexta", "fmt": "Feed + Stories", "titulo": "Feliz Ano Novo", "tag": "Data especial ·", "aviso": "Arte especial de Ano Novo em criação. Enviamos para você aprovar à parte."}];
+const STORIES = new Set([]); // posts que a cliente escolheu para STORIES (arte 9:16 inteira, sem corte) // posts que a cliente escolheu fazer em VÍDEO: só aviso, sem botões e fora da contagem // versão (hash) de cada arte: resposta de versão antiga não vale
+const LABEL = {aprovado:"Aprovada", ajuste:"Ajuste pedido", recusado:"Recusada"};
+const FALA = window.SpeechRecognition || window.webkitSpeechRecognition || null;  // voz → texto do próprio aparelho
+const KEY = "artes:" + PLAN_ID;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+let db = null, me = null;
+const pos = {};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dd = p => String(p.dia).padStart(2,"0") + "/" + String(p.mes).padStart(2,"0");
+const items = () => POSTS.filter(p => ARTES[p.id] && ARTES[p.id].length).sort((a,b) => POSTS.indexOf(a) - POSTS.indexOf(b));
+function cur(id){ const s = state[id] || {}; return (s.v && ARTES_V[id] && s.v !== ARTES_V[id]) ? {} : s; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+function renderFeed(){
+  const list = items().filter(p => !STORIES.has(p.id)).slice().reverse().slice(0, 9);  // stories não entram no feed
+  const cells = list.map(p => `<a href="#a-${p.id}" aria-label="${esc(p.titulo)}"><img src="${ARTES[p.id][0]}" alt=""><span class="dot ${cur(p.id).status ? "s-"+cur(p.id).status : ""}"></span></a>`);
+  while (cells.length < 9) cells.push('<div class="ph">seu feed</div>');
+  document.getElementById("feed").innerHTML = cells.join("");
+}
+function card(p){
+  const imgs = ARTES[p.id], n = imgs.length, k = pos[p.id] || 0, s = cur(p.id), st = s.status || "";
+  return `<article class="post" id="a-${p.id}">
+    <div><div class="slider${STORIES.has(p.id) ? " story" : ""}"><div class="track" style="transform:translateX(-${k*100}%)">${imgs.map((u,i) => `<img src="${u}" alt="${esc(p.titulo)}, ${i+1} de ${n}" loading="lazy">`).join("")}</div>
+      ${n > 1 ? `<button class="nav pv" type="button" data-s="${p.id}" data-d="-1" aria-label="Anterior">‹</button><button class="nav nx" type="button" data-s="${p.id}" data-d="1" aria-label="Próximo">›</button><span class="cnt">${k+1}/${n}</span>` : ""}</div>
+      ${n > 1 ? `<div class="dots">${imgs.map((_,i) => `<i class="${i===k?"on":""}"></i>`).join("")}</div>` : ""}</div>
+    <div class="info">
+      <div class="when"><b>${dd(p)}</b><span>${esc(p.dow)} · ${esc(p.hora || "")}</span><span class="fmt">${STORIES.has(p.id) ? "Stories" : esc(p.fmt)}</span></div>
+      <h3>${esc(p.titulo)}</h3>
+      <span class="status ${st ? "s-"+st : ""}">${st ? LABEL[st] : "A revisar"}</span>
+      ${STORIES.has(p.id) ? "" : `<div class="legbox"><div class="leglbl">Legenda</div><div class="cap">${esc(p.legenda)}</div></div>`}
+      <div class="decide" role="group" aria-label="Sua resposta">
+        <button class="btn a" type="button" data-act="aprovado" data-id="${p.id}" aria-pressed="${st==="aprovado"}">Aprovar</button>
+        <button class="btn j" type="button" data-act="ajuste" data-id="${p.id}" aria-pressed="${st==="ajuste"}">Pedir ajuste</button>
+        <button class="btn r" type="button" data-act="recusado" data-id="${p.id}" aria-pressed="${st==="recusado"}">Recusar</button>
+        <div class="adjust" ${st==="ajuste" ? "" : "hidden"}>
+          <label for="n-${p.id}">O que você quer mudar nesta arte?</label>
+          ${FALA ? `<button class="mic" type="button" data-mic="${p.id}" aria-label="Segure e fale o ajuste; ao soltar vira texto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+            <span class="lbl">Segure e fale o ajuste</span></button>
+          <p class="mic-dica">Ao soltar, sua fala vira texto aqui embaixo. Confira e toque em Salvar ajuste.</p>`
+          : `<p class="mic-dica">Dica: toque no microfone do teclado para falar em vez de digitar.</p>`}
+          <textarea id="n-${p.id}">${esc(s.nota || "")}</textarea>
+          <div><button class="btn j" type="button" data-note="${p.id}" aria-pressed="true">Salvar ajuste</button> <span class="saved" id="sv-${p.id}"></span></div>
+        </div>
+      </div>
+    </div></article>`;
+}
+function renderList(){
+  const box = document.getElementById("list"), list = items();
+  const drafts = {}; box.querySelectorAll("textarea").forEach(t => drafts[t.id] = t.value);
+  const open = new Set([...box.querySelectorAll("details[open]")].map(d => d.closest(".post").id));
+  // vídeos PRIMEIRO, em destaque: a cliente precisa ver logo que esses viram vídeo (Fabio, 27/10)
+  box.innerHTML = (VIDEOS.length ? `<div class="vids"><h3>📌 Datas que já estão cuidadas</h3>
+      <p class="vlead">Estes dias não precisam de aprovação aqui. Logo abaixo estão as artes para aprovar.</p>
+      ${VIDEOS.map(v => `<article class="vid" id="v-${v.id}">
+      <div class="when"><b>${esc(v.quando)}</b><span>${esc(v.fmt)}</span></div><h4>${esc(v.titulo)}</h4>
+      <p><span class="tag">${esc(v.tag)}</span>${esc(v.aviso)}</p></article>`).join("")}</div><h3 class="arts-h">🖼️ Artes para aprovar</h3>` : "")
+    + (list.length ? list.map(card).join("") : '<div class="empty">As artes aparecem aqui assim que ficarem prontas.</div>');
+  Object.entries(drafts).forEach(([k,v]) => { const t = document.getElementById(k); if (t && v) t.value = v; });
+  open.forEach(id => { const d = document.querySelector(`#${id} details`); if (d) d.open = true; });
+}
+function summary(){
+  const L = [`Aprovação das artes · ${MES} · ${CLIENTE}`];
+  const group = (st, title) => { const ps = items().filter(p => cur(p.id).status === st); if (!ps.length) return;
+    L.push("", title); ps.forEach(p => { L.push(`• ${dd(p)} ${p.titulo}`); if (st === "ajuste" && cur(p.id).nota) L.push(`   Ajuste: ${cur(p.id).nota}`); }); };
+  group("aprovado","✅ Aprovadas"); group("ajuste","✏️ Ajustes"); group("recusado","❌ Recusadas");
+  return L.join("\n");
+}
+function renderBar(){
+  const list = items(), n = list.length || 1, c = {aprovado:0, ajuste:0, recusado:0};
+  list.forEach(p => { const s = cur(p.id).status; if (s) c[s]++; });
+  // % , "Clique em Concluir" e o botão Concluir vêm do shim.js do site (iguais em todas as páginas)
+  document.getElementById("barText").textContent = `${c.aprovado + c.ajuste + c.recusado} de ${list.length} respondidas`;
+  document.getElementById("pa").style.width = (c.aprovado/n*100) + "%";
+  document.getElementById("pj").style.width = (c.ajuste/n*100) + "%";
+  document.getElementById("pr").style.width = (c.recusado/n*100) + "%";
+  const wa = document.getElementById("wa");   // sem login as respostas não chegam ao nosso banco: manda o resumo pelo WhatsApp
+  wa.hidden = !(c.aprovado + c.ajuste + c.recusado);
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(summary());
+}
+function render(){ renderFeed(); renderList(); renderBar(); }
+
+async function decide(id, status, nota){
+  const next = {status, nota: status === "ajuste" ? (nota || "") : "", at: new Date().toISOString(), v: ARTES_V[id] || ""};
+  state = {...state, [id]: next}; save(); render();
+  const el = document.getElementById("sv-" + id);
+  if (!db) { if (el) el.textContent = "Salvo neste aparelho"; return; }
+  try { await db.collection("artes").doc(id).set({...next, by: me || null}); if (el) el.textContent = "Salvo"; }
+  catch (e) { if (el) el.textContent = "Salvo neste aparelho"; }
+}
+
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-act]");
+  if (a) { const id = a.dataset.id;
+    if (a.dataset.act === "ajuste") { state = {...state, [id]: {...cur(id), status:"ajuste", v: ARTES_V[id] || ""}}; save(); render(); const t = document.getElementById("n-"+id); if (t) t.focus(); return; }
+    decide(id, a.dataset.act); return; }
+  const n = e.target.closest("[data-note]");
+  if (n) { const id = n.dataset.note; decide(id, "ajuste", document.getElementById("n-"+id).value.trim()); return; }
+  const s = e.target.closest("[data-s]");
+  if (s) { const id = s.dataset.s, len = ARTES[id].length; pos[id] = ((pos[id] || 0) + Number(s.dataset.d) + len) % len; renderList(); }
+});
+
+// Ajuste por voz (Fabio, 11/11): segura, fala e ao soltar vira texto. Nenhum áudio é gravado nem enviado:
+// o próprio celular transcreve e só o texto entra na caixa. Toque rápido = liga, toque de novo = desliga.
+let fala = null;
+function pararFala(){ if (fala) { try { fala.rec.stop(); } catch (e) {} } }
+function iniciarFala(id, btn){
+  pararFala();
+  const rec = new FALA(); rec.lang = "pt-BR"; rec.continuous = true; rec.interimResults = true;
+  const caixa = () => document.getElementById("n-" + id);
+  const base = (caixa()?.value || "").trim();
+  let final = "";
+  const escrever = (parcial) => { const t = caixa(); if (t) t.value = [base, final, parcial].filter(Boolean).join(" ").replace(/\s+/g, " "); };
+  rec.onresult = ev => { let parcial = "";
+    for (let i = ev.resultIndex; i < ev.results.length; i++) { const r = ev.results[i];
+      if (r.isFinal) final = (final + " " + r[0].transcript).trim(); else parcial += r[0].transcript; }
+    escrever(parcial); };
+  const fim = () => { escrever(""); btn.classList.remove("on"); btn.querySelector(".lbl").textContent = "Segure e fale o ajuste"; if (fala && fala.rec === rec) fala = null; };
+  rec.onend = fim;
+  rec.onerror = ev => { fim(); if (ev.error === "not-allowed" || ev.error === "service-not-allowed")
+    alert("Para falar o ajuste, permita o uso do microfone. Ou toque no microfone do teclado."); };
+  fala = {rec, id, inicio: Date.now(), travado: false};
+  btn.classList.add("on"); btn.querySelector(".lbl").textContent = "Ouvindo… solte para terminar";
+  try { rec.start(); } catch (e) { fim(); }
+}
+document.addEventListener("pointerdown", e => { const b = e.target.closest("[data-mic]"); if (!b) return; e.preventDefault();
+  if (fala && fala.travado && fala.id === b.dataset.mic) { pararFala(); return; }
+  iniciarFala(b.dataset.mic, b); });
+["pointerup","pointercancel","pointerleave"].forEach(tipo => document.addEventListener(tipo, e => {
+  if (!fala || !e.target.closest || !e.target.closest("[data-mic]")) return;
+  if (tipo === "pointerup" && Date.now() - fala.inicio < 350) { fala.travado = true; return; }  // toque rápido: segue ouvindo
+  if (!fala.travado) pararFala(); }));
+document.addEventListener("contextmenu", e => { if (e.target.closest("[data-mic]")) e.preventDefault(); });
+
+render();
+(async () => {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const user = await window.claude.use("user");
+    if (user) { try { me = await user.id(); } catch (e) {} }
+    db = await window.claude.use("db");
+    renderBar();
+    if (!db) return;
+    db.collection("artes").onSnapshot(snap => {
+      let changed = false; const next = {...state};
+      snap.docs.forEach(d => { const v = d.data(); if (v && v.status) { next[d.id] = {status:v.status, nota:v.nota || "", at:v.at || "", v:v.v || ""}; changed = true; } });
+      if (changed) { state = next; save(); render(); }
+    });
+  } catch (e) {}
+})();
+</script>
