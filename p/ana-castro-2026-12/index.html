@@ -178,7 +178,7 @@ function card(p){
       ${n > 1 ? `<div class="dots">${imgs.map((_,i) => `<i class="${i===k?"on":""}"></i>`).join("")}</div>` : ""}</div>
     <div class="info">
       <div class="when"><b>${dd(p)}</b><span>${esc(p.dow)} · ${esc(p.hora || "")}</span><span class="fmt">${STORIES.has(p.id) ? "Stories" : esc(p.fmt)}</span></div>
-      <h3>${esc(p.titulo)}</h3>
+      ${STORIES.has(p.id) ? "" : `<h3>${esc(p.titulo)}</h3>`}
       <span class="status ${st ? "s-"+st : ""}">${st ? LABEL[st] : "A revisar"}</span>
       ${STORIES.has(p.id) ? "" : `<div class="legbox"><div class="leglbl">Legenda</div><div class="cap">${esc(p.legenda)}</div></div>`}
       <div class="decide" role="group" aria-label="Sua resposta">
