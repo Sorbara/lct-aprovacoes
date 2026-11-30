@@ -1,0 +1,304 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script src="../shim.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dra. Ana Castro Vefago · Artes de Dezembro e férias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Página de aprovação das ARTES (genérica por cliente). Accent da marca da cliente via #7B3F44. */
+:root{
+  --paper:#FAF8F6; --surface:#FFFFFF; --soft:#F6E6E6; --line:#E8E1DA; --ink:#2A2624; --muted:#6E6660;
+  --accent:#7B3F44; --ok:#2F7A4F; --ok-bg:#E3F1E8; --warn:#A8620B; --warn-bg:#FBEEDC; --no:#A23B33; --no-bg:#F7E3E1;
+  --display:"Fraunces",Georgia,serif; --body:"Manrope","Helvetica Neue",Arial,sans-serif; --r:18px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#171412; --surface:#211D1A; --soft:#2C2622; --line:#38312C; --ink:#F2ECE6; --muted:#B4AAA1;
+  --ok:#7CC79A; --ok-bg:#1C2D23; --warn:#E9A957; --warn-bg:#33271A; --no:#E8857C; --no-bg:#35201E; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#171412; --surface:#211D1A; --soft:#2C2622; --line:#38312C; --ink:#F2ECE6; --muted:#B4AAA1;
+  --ok:#7CC79A; --ok-bg:#1C2D23; --warn:#E9A957; --warn-bg:#33271A; --no:#E8857C; --no-bg:#35201E; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 120px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.lct{height:74px;width:auto;mix-blend-mode:multiply}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .lct{filter:invert(1);mix-blend-mode:screen}}
+:root[data-theme="dark"] .lct{filter:invert(1);mix-blend-mode:screen}
+.who{display:flex;align-items:center;gap:12px;min-width:0}
+.who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.who b{display:block;font-size:14px}.who small{color:var(--muted);font-size:12px}
+.hero{padding:52px 0 34px;display:grid;gap:14px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,9vw,104px);line-height:.95;margin:0;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p{margin:0;max-width:58ch;color:var(--muted);font-size:16px}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.steps span{font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.steps i{font-style:normal;color:var(--accent);margin-right:6px}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4.4vw,40px);margin:0 0 22px}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:430px;margin:0 auto;border-radius:16px;overflow:hidden;background:var(--line)}
+.feed a{display:block;aspect-ratio:4/5;position:relative}
+.feed img{width:100%;height:100%;object-fit:cover;display:block}
+.feed .ph{background:var(--soft);display:grid;place-items:center;font-size:11px;color:var(--muted)}
+.feed .dot{position:absolute;right:6px;top:6px;width:13px;height:13px;border-radius:50%;border:2px solid #fff;background:#cfc7bf}
+.dot.s-aprovado{background:var(--ok)}.dot.s-ajuste{background:var(--warn)}.dot.s-recusado{background:var(--no)}
+.feedcap{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+.list{display:grid;gap:28px}
+.post{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;scroll-margin-top:20px}
+@media (max-width:820px){.post{grid-template-columns:1fr;padding:12px;gap:16px}}
+.slider{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#111}
+.track{display:flex;height:100%;transition:transform .3s ease}
+.track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover}
+.slider.story{aspect-ratio:9/16;max-height:640px;margin:0 auto}.slider.story .track img{object-fit:contain}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#222;font-size:20px;display:grid;place-items:center}
+.nav.pv{left:10px}.nav.nx{right:10px}
+.cnt{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;border-radius:999px;padding:2px 9px}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 0}.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--accent)}
+.info{display:flex;flex-direction:column;gap:14px;min-width:0}
+.when{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.when b{font-family:var(--display);font-weight:600;font-size:38px;line-height:1}
+.when span{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.fmt{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 10px}
+.info h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2;margin:0}
+.status{align-self:flex-start;font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--soft);color:var(--muted)}
+.status.s-aprovado{background:var(--ok-bg);color:var(--ok)}.status.s-ajuste{background:var(--warn-bg);color:var(--warn)}.status.s-recusado{background:var(--no-bg);color:var(--no)}
+details{border-top:1px solid var(--line);padding-top:12px}
+.legbox{border-top:1px solid var(--line);padding-top:12px}
+.leglbl{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+summary{cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);list-style:none}
+summary::-webkit-details-marker{display:none}
+.cap{white-space:pre-line;font-size:14.5px;margin-top:10px}
+.decide{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
+.btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;transition:transform .12s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.a[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.j[aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:#fff}
+.btn.r[aria-pressed="true"]{background:var(--no);border-color:var(--no);color:#fff}
+.adjust{display:grid;gap:8px;width:100%}
+.adjust label{font-size:13px;font-weight:700}
+.adjust textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:10px 12px;font:inherit;font-size:14px;resize:vertical}
+.saved{font-size:12px;color:var(--muted)}
+.mic{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border:1.5px dashed var(--accent);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;font-size:15px;font-weight:700;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:background .15s,color .15s,transform .15s}
+.mic svg{width:22px;height:22px;flex:none}
+.mic.on{background:var(--warn);border-color:var(--warn);border-style:solid;color:#fff;transform:scale(.98)}
+.mic.on .lbl::after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;border-radius:50%;background:#fff;animation:piscar 1s infinite}
+@keyframes piscar{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.mic.on .lbl::after{animation:none}}
+.mic-dica{font-size:12px;color:var(--muted);margin:-2px 0 0}
+.vids{margin:0 0 30px;display:grid;gap:14px;background:var(--soft,#F3EADF);border-radius:var(--r);padding:20px}.vids h3{font-size:20px;margin:0}.vlead{margin:0 0 4px;line-height:1.45}.arts-h{font-size:20px;margin:6px 0 16px}.vid{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--r);padding:18px 20px}.vid .when{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:var(--muted)}.vid .when b{color:var(--ink,#222);font-size:16px}.vid h4{margin:6px 0 8px;font-size:17px;line-height:1.3}.vid p{margin:0;line-height:1.45}.vid .tag{display:inline-block;font-weight:700;color:var(--accent);margin-right:6px}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:30px;text-align:center;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));z-index:5}
+.bar .in{max-width:1080px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar .t{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.bar .t.ok{color:var(--ok)}
+.prog{flex:1;min-width:120px;height:8px;border-radius:999px;background:var(--soft);overflow:hidden;display:flex}
+.prog i{height:100%}.prog .a{background:var(--ok)}.prog .j{background:var(--warn)}.prog .r{background:var(--no)}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#1F9D55;color:#fff;border-radius:999px;padding:10px 16px;font-weight:700;font-size:13px;text-decoration:none}
+.bn{display:grid;gap:26px}.bn h3{font-family:var(--display);font-weight:400;font-size:22px;margin:0 0 10px}
+.bn figure{margin:0 0 10px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}.bn img{display:block;width:100%;height:auto}
+.bnote{color:var(--muted);font-size:14px;margin:-10px 0 18px}
+footer{padding:36px 0 10px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media (max-width:480px){.lct{height:54px}.who small{display:none}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <img class="lct" src="img/f62ab75b589c14.png" alt="London Content Trends" width="140" height="74">
+    <div class="who"><img src="img/a3ef9db017ee18.jpg" alt="" width="46" height="46"><div><b>Dra. Ana Castro Vefago</b><small>@dra.anacastrovefago</small></div></div>
+  </header>
+
+  <section class="hero" aria-labelledby="t" style="border-top:0">
+    <div class="eyebrow">Aprovação das artes · Instagram</div>
+    <h1 id="t">Artes de <em>dezembro e férias</em></h1>
+    <p>Programação de 01/12 a 21/01, cobrindo dezembro, o seu recesso de fim de ano e a semana da volta: 14 conteúdos às terças e quintas, às 11h30, alternando posts de feed e sequências de stories. Veja como ficam no seu feed e, em cada um, toque em Aprovar, Pedir ajuste ou Recusar.</p>
+    <div class="steps"><span><i>1</i>Veja a arte (arraste para ver os slides)</span><span><i>2</i>Leia a legenda</span><span><i>3</i>Responda</span></div>
+  </section>
+
+  <section aria-labelledby="f-t">
+    <h2 id="f-t">Como fica o seu feed</h2>
+    <div class="feed" id="feed" aria-label="Prévia do perfil"></div>
+    <p class="feedcap">Toque numa arte para ir até ela.</p>
+  </section>
+
+  <section aria-labelledby="l-t">
+    <h2 id="l-t">Artes para aprovar</h2>
+    <div class="list" id="list"></div>
+  </section>
+
+  
+
+  <footer>London Content Trends</footer>
+</div>
+
+<div class="bar" role="status" aria-live="polite">
+  <div class="in">
+    <span class="t" id="barText"></span>
+    <div class="prog" aria-hidden="true"><i class="a" id="pa"></i><i class="j" id="pj"></i><i class="r" id="pr"></i></div>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener" hidden>Enviar minhas respostas no WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const PLAN_ID = "ana-castro-2026-12";
+const CLIENTE = "Dra. Ana Castro Vefago";
+const MES = "Dezembro e férias";
+const POSTS = [{"id": "p1", "dia": 1, "mes": 12, "dow": "Terça", "fmt": "Carrossel", "hora": "11h30", "titulo": "Seu ultrassom veio normal. Mas a dor continua. E agora?", "legenda": "Seu ultrassom veio normal. Mas a dor continua. E agora? 🤎\n\nUm exame sem alterações não significa que a sua dor não tenha uma causa.\n\nAlgumas condições, como determinadas formas de endometriose, podem não aparecer no ultrassom convencional. Por isso, a investigação considera onde a dor aparece, a intensidade, a relação com o ciclo menstrual e os outros sintomas.\n\nO exame é uma parte da avaliação, não a resposta inteira. Sua dor merece ser investigada, mesmo quando o laudo vem normal. 💜\n\nSalve este post e agende sua consulta pelo link da bio.\n\n#DorPélvica #Endometriose #SaúdeDaMulher #NãoNormalize #Ginecologia"}, {"id": "p2", "dia": 3, "mes": 12, "dow": "Quinta", "fmt": "Stories", "hora": "11h30", "titulo": "Você faz xixi toda hora, mas seus exames não mostram infecção? Talvez a causa seja outra.", "legenda": ""}, {"id": "p3", "dia": 8, "mes": 12, "dow": "Terça", "fmt": "Carrossel", "hora": "11h30", "titulo": "Sangrou depois da relação? Nem sempre é apenas atrito!", "legenda": "Sangrou depois da relação? Nem sempre é apenas atrito. 🤎\n\nRessecamento vaginal, inflamações, pólipos e alterações no colo do útero estão entre as causas possíveis desse sangramento.\n\nE sim: mesmo que tenha acontecido uma única vez, vale conversar com a sua ginecologista. Muitas causas são benignas e simples de tratar, mas a origem precisa ser identificada.\n\nNão normalize sangramentos sem conhecer a causa. Sua saúde merece atenção. 💜\n\nAgende sua consulta pelo link da bio.\n\n#SaúdeÍntima #SaúdeDaMulher #Ginecologia #NãoNormalize #CuidadoFeminino"}, {"id": "p4", "dia": 10, "mes": 12, "dow": "Quinta", "fmt": "Stories", "hora": "11h30", "titulo": "Coçou? É candidíase? Nem sempre!", "legenda": ""}, {"id": "p5", "dia": 15, "mes": 12, "dow": "Terça", "fmt": "Carrossel", "hora": "11h30", "titulo": "Seu útero pode estar virado para trás. E isso não significa que exista algum problema!", "legenda": "Seu útero pode estar virado para trás. E isso não significa que exista algum problema. 🤎\n\nO útero retrovertido é aquele inclinado em direção à coluna, em vez de voltado para a frente. É uma variação anatômica comum, encontrada em muitas mulheres.\n\nNa maioria dos casos, ele não interfere na fertilidade, não impede uma gravidez e não exige tratamento.\n\nDescobriu essa característica no ultrassom? Não precisa se assustar. Se tiver dor ou outros sintomas, aí sim vale investigar com calma. 💜\n\nCompartilhe este conteúdo com uma mulher que também precisa saber disso.\n\n#ÚteroRetrovertido #Ultrassom #SaúdeDaMulher #Ginecologia #Fertilidade"}, {"id": "p6", "dia": 17, "mes": 12, "dow": "Quinta", "fmt": "Stories", "hora": "11h30", "titulo": "Você usa o mesmo anticoncepcional há 10 anos. Mas será que ele ainda é o ideal?", "legenda": ""}, {"id": "p7", "dia": 22, "mes": 12, "dow": "Terça", "fmt": "Feed", "hora": "11h30", "titulo": "O cisto sumiu de um ultrassom para outro. Como assim?", "legenda": "O cisto sumiu de um ultrassom para outro. Como assim? 🤎\n\nIsso é mais comum do que parece. Muitos cistos de ovário são funcionais: se formam durante o ciclo menstrual, ligados à ovulação, e desaparecem sozinhos em algumas semanas.\n\nPor isso, em muitos casos, a conduta é repetir o exame depois de um ou dois ciclos antes de pensar em qualquer tratamento.\n\nMas nem todo cisto é igual. Tamanho, aspecto no ultrassom, sintomas e idade mudam a avaliação, e é isso que define o acompanhamento certo para você. 💜\n\nAgende sua consulta pelo link da bio.\n\n#CistoNoOvário #Ultrassom #SaúdeDaMulher #Ginecologia #CicloMenstrual"}, {"id": "p8", "dia": 29, "mes": 12, "dow": "Terça", "fmt": "Stories", "hora": "11h30", "titulo": "Sua barriga incha tanto que parece aumentar de tamanho ao longo do dia?", "legenda": ""}, {"id": "p9", "dia": 5, "mes": 1, "dow": "Terça", "fmt": "Carrossel", "hora": "11h30", "titulo": "Seu ovário não apareceu no ultrassom. Ele sumiu?", "legenda": "Seu ovário não apareceu no ultrassom. Ele sumiu? 🤎\n\nCalma. Não visualizar um ovário durante o exame não significa que ele esteja ausente ou que tenha parado de funcionar.\n\nGases intestinais, a posição dos ovários e características anatômicas podem dificultar a visualização. Depois da menopausa, o tamanho reduzido dos ovários também torna o exame mais difícil.\n\nNão visualizado não significa inexistente. Na dúvida, leve o laudo para a consulta e a gente interpreta junto. 💜\n\nCompartilhe com alguém que já ficou preocupada ao ler um laudo.\n\n#Ultrassom #Ovários #SaúdeDaMulher #Ginecologia #LaudoSemSusto"}, {"id": "p10", "dia": 7, "mes": 1, "dow": "Quinta", "fmt": "Stories", "hora": "11h30", "titulo": "Você sabia que pode menstruar sem ter ovulado? Sim, isso é possível!", "legenda": ""}, {"id": "p11", "dia": 12, "mes": 1, "dow": "Terça", "fmt": "Carrossel", "hora": "11h30", "titulo": "Você sente uma pontada na região íntima do nada?", "legenda": "Você sente uma pontada na região íntima do nada? 🤎\n\nAquela dor rápida, como uma fisgada, pode ter diferentes explicações: espasmos da musculatura pélvica, irritação de nervos ou outras condições ginecológicas. E nem sempre a origem da dor está exatamente onde você a sente.\n\nQuando as pontadas são frequentes, intensas ou vêm acompanhadas de outros sintomas, é hora de investigar. Dor que se repete não deve ser considerada normal sem avaliação.\n\nSeu corpo está tentando te dizer alguma coisa. Não ignore. 💜\n\nAgende sua consulta pelo link da bio.\n\n#SaúdeÍntima #DorPélvica #AssoalhoPélvico #SaúdeDaMulher #NãoNormalize"}, {"id": "p12", "dia": 14, "mes": 1, "dow": "Quinta", "fmt": "Stories", "hora": "11h30", "titulo": "Sente um peso na região íntima, como se alguma coisa estivesse descendo?", "legenda": ""}, {"id": "p13", "dia": 19, "mes": 1, "dow": "Terça", "fmt": "Stories", "hora": "11h30", "titulo": "Sua calcinha vive úmida, mesmo quando você não está menstruada? Isso pode ter diferentes explicações!", "legenda": ""}, {"id": "p14", "dia": 21, "mes": 1, "dow": "Quinta", "fmt": "Stories", "hora": "11h30", "titulo": "Seu ultrassom mostrou vários folículos. Você tem SOP?", "legenda": ""}];   // [{id, dia, mes, dow, fmt, hora, titulo, legenda}]
+const ARTES = {"p1": ["img/2e0927be1fdf8e.jpg", "img/9cb6fb9c5f1368.jpg", "img/ce213ac7fdd280.jpg", "img/5fc69e1185c1b2.jpg"], "p2": ["img/a8ed6e0c3dadfd.jpg", "img/3142886793b361.jpg", "img/8e0abd9c9f58ed.jpg", "img/39f75125767c69.jpg"], "p3": ["img/d8280fd58047ad.jpg", "img/7bbfabd76ec2b7.jpg", "img/50a3f5b859be5a.jpg", "img/1983f90948e52b.jpg"], "p4": ["img/16e446ff5906a9.jpg", "img/c0a940d0a01f73.jpg", "img/4e996b94825926.jpg", "img/1ab9feaf5e9b09.jpg"], "p5": ["img/1a0b2984e85897.jpg", "img/5f473ad633c77b.jpg", "img/04c045fd6f6298.jpg", "img/2d46270555226f.jpg"], "p6": ["img/775027e161770b.jpg", "img/ba62f3f36ce56e.jpg", "img/fa4062e208fcad.jpg", "img/122a148761b3ab.jpg"], "p7": ["img/607e318cc140c7.jpg"], "p8": ["img/88d7007dfe9bad.jpg", "img/d40b35251e5fd8.jpg", "img/a8a6d495b5347e.jpg", "img/9d17e6dd946bb8.jpg"], "p9": ["img/2dada093991989.jpg", "img/172d3d8082c387.jpg", "img/44b04a440d40f5.jpg", "img/0d5931ab87adb6.jpg"], "p10": ["img/7d3e30a0b77653.jpg", "img/25cea38d78ad74.jpg", "img/64a2b2edfc8837.jpg", "img/1029a77ae623e0.jpg"], "p11": ["img/ff05c5c367608b.jpg", "img/aa5c6310375870.jpg", "img/db4ab41fb43668.jpg", "img/5a81b9c8f043e1.jpg"], "p12": ["img/3cda876db70e23.jpg", "img/19fdab29c8eb1c.jpg", "img/0e62a46a15a91c.jpg", "img/be920e2ae2112f.jpg"], "p13": ["img/aeae4ac3097fbe.jpg", "img/9cc9471ea237dc.jpg", "img/c318f90ea394e6.jpg", "img/5a22c03fe56d44.jpg"], "p14": ["img/f91910a8de92cf.jpg", "img/704750ad9a1094.jpg", "img/bac05164a58d96.jpg", "img/f6263c966e48cb.jpg"]};   // {post_id: [dataURI...]}
+const ARTES_V = {"p1": "6ea216c00427", "p2": "fa8897a5fdf6", "p3": "be63dcd0a1e4", "p4": "0d1a8f726e59", "p5": "b82da2318581", "p6": "99a82ca7e670", "p7": "ec37c63541db", "p8": "e2b46bf43585", "p9": "a8d5cfccf034", "p10": "8002f5f4bc54", "p11": "067e7400b21e", "p12": "0c0adc01bd78", "p13": "64fba0ed3619", "p14": "6fed3c327182"};
+const VIDEOS = [{"id": "natal", "quando": "24/12 · Quinta · 12h00", "fmt": "Feed", "titulo": "Feliz Natal", "tag": "Data especial ·", "aviso": "Post especial de Natal. Em breve enviaremos para você aprovar."}, {"id": "anonovo", "quando": "31/12 · Quinta · 12h00", "fmt": "Feed", "titulo": "Feliz Ano Novo", "tag": "Data especial ·", "aviso": "Post especial de Ano Novo. Em breve enviaremos para você aprovar."}];
+const STORIES = new Set(["p2", "p4", "p6", "p8", "p10", "p12", "p13", "p14"]); // posts que a cliente escolheu para STORIES (arte 9:16 inteira, sem corte) // posts que a cliente escolheu fazer em VÍDEO: só aviso, sem botões e fora da contagem // versão (hash) de cada arte: resposta de versão antiga não vale
+const LABEL = {aprovado:"Aprovada", ajuste:"Ajuste pedido", recusado:"Recusada"};
+const FALA = window.SpeechRecognition || window.webkitSpeechRecognition || null;  // voz → texto do próprio aparelho
+const KEY = "artes:" + PLAN_ID;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+let db = null, me = null;
+const pos = {};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dd = p => String(p.dia).padStart(2,"0") + "/" + String(p.mes).padStart(2,"0");
+const items = () => POSTS.filter(p => ARTES[p.id] && ARTES[p.id].length).sort((a,b) => POSTS.indexOf(a) - POSTS.indexOf(b));
+function cur(id){ const s = state[id] || {}; return (s.v && ARTES_V[id] && s.v !== ARTES_V[id]) ? {} : s; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+function renderFeed(){
+  const list = items().filter(p => !STORIES.has(p.id)).slice().reverse().slice(0, 9);  // stories não entram no feed
+  const cells = list.map(p => `<a href="#a-${p.id}" aria-label="${esc(p.titulo)}"><img src="${ARTES[p.id][0]}" alt=""><span class="dot ${cur(p.id).status ? "s-"+cur(p.id).status : ""}"></span></a>`);
+  while (cells.length < 9) cells.push('<div class="ph">seu feed</div>');
+  document.getElementById("feed").innerHTML = cells.join("");
+}
+function card(p){
+  const imgs = ARTES[p.id], n = imgs.length, k = pos[p.id] || 0, s = cur(p.id), st = s.status || "";
+  return `<article class="post" id="a-${p.id}">
+    <div><div class="slider${STORIES.has(p.id) ? " story" : ""}"><div class="track" style="transform:translateX(-${k*100}%)">${imgs.map((u,i) => `<img src="${u}" alt="${esc(p.titulo)}, ${i+1} de ${n}" loading="lazy">`).join("")}</div>
+      ${n > 1 ? `<button class="nav pv" type="button" data-s="${p.id}" data-d="-1" aria-label="Anterior">‹</button><button class="nav nx" type="button" data-s="${p.id}" data-d="1" aria-label="Próximo">›</button><span class="cnt">${k+1}/${n}</span>` : ""}</div>
+      ${n > 1 ? `<div class="dots">${imgs.map((_,i) => `<i class="${i===k?"on":""}"></i>`).join("")}</div>` : ""}</div>
+    <div class="info">
+      <div class="when"><b>${dd(p)}</b><span>${esc(p.dow)} · ${esc(p.hora || "")}</span><span class="fmt">${STORIES.has(p.id) ? "Stories" : esc(p.fmt)}</span></div>
+      <h3>${esc(p.titulo)}</h3>
+      <span class="status ${st ? "s-"+st : ""}">${st ? LABEL[st] : "A revisar"}</span>
+      ${STORIES.has(p.id) ? "" : `<div class="legbox"><div class="leglbl">Legenda</div><div class="cap">${esc(p.legenda)}</div></div>`}
+      <div class="decide" role="group" aria-label="Sua resposta">
+        <button class="btn a" type="button" data-act="aprovado" data-id="${p.id}" aria-pressed="${st==="aprovado"}">Aprovar</button>
+        <button class="btn j" type="button" data-act="ajuste" data-id="${p.id}" aria-pressed="${st==="ajuste"}">Pedir ajuste</button>
+        <button class="btn r" type="button" data-act="recusado" data-id="${p.id}" aria-pressed="${st==="recusado"}">Recusar</button>
+        <div class="adjust" ${st==="ajuste" ? "" : "hidden"}>
+          <label for="n-${p.id}">O que você quer mudar nesta arte?</label>
+          ${FALA ? `<button class="mic" type="button" data-mic="${p.id}" aria-label="Segure e fale o ajuste; ao soltar vira texto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+            <span class="lbl">Segure e fale o ajuste</span></button>
+          <p class="mic-dica">Ao soltar, sua fala vira texto aqui embaixo. Confira e toque em Salvar ajuste.</p>`
+          : `<p class="mic-dica">Dica: toque no microfone do teclado para falar em vez de digitar.</p>`}
+          <textarea id="n-${p.id}">${esc(s.nota || "")}</textarea>
+          <div><button class="btn j" type="button" data-note="${p.id}" aria-pressed="true">Salvar ajuste</button> <span class="saved" id="sv-${p.id}"></span></div>
+        </div>
+      </div>
+    </div></article>`;
+}
+function renderList(){
+  const box = document.getElementById("list"), list = items();
+  const drafts = {}; box.querySelectorAll("textarea").forEach(t => drafts[t.id] = t.value);
+  const open = new Set([...box.querySelectorAll("details[open]")].map(d => d.closest(".post").id));
+  // vídeos PRIMEIRO, em destaque: a cliente precisa ver logo que esses viram vídeo (Fabio, 27/10)
+  box.innerHTML = (VIDEOS.length ? `<div class="vids"><h3>Natal e Ano Novo</h3>
+      <p class="vlead">Estes posts especiais estão sendo preparados. Em breve enviaremos para você aprovar. Logo abaixo estão as artes da programação.</p>
+      ${VIDEOS.map(v => `<article class="vid" id="v-${v.id}">
+      <div class="when"><b>${esc(v.quando)}</b><span>${esc(v.fmt)}</span></div><h4>${esc(v.titulo)}</h4>
+      <p><span class="tag">${esc(v.tag)}</span>${esc(v.aviso)}</p></article>`).join("")}</div>` : "")
+    + (list.length ? list.map(card).join("") : '<div class="empty">As artes aparecem aqui assim que ficarem prontas.</div>');
+  Object.entries(drafts).forEach(([k,v]) => { const t = document.getElementById(k); if (t && v) t.value = v; });
+  open.forEach(id => { const d = document.querySelector(`#${id} details`); if (d) d.open = true; });
+}
+function summary(){
+  const L = [`Aprovação das artes · ${MES} · ${CLIENTE}`];
+  const group = (st, title) => { const ps = items().filter(p => cur(p.id).status === st); if (!ps.length) return;
+    L.push("", title); ps.forEach(p => { L.push(`• ${dd(p)} ${p.titulo}`); if (st === "ajuste" && cur(p.id).nota) L.push(`   Ajuste: ${cur(p.id).nota}`); }); };
+  group("aprovado","✅ Aprovadas"); group("ajuste","✏️ Ajustes"); group("recusado","❌ Recusadas");
+  return L.join("\n");
+}
+function renderBar(){
+  const list = items(), n = list.length || 1, c = {aprovado:0, ajuste:0, recusado:0};
+  list.forEach(p => { const s = cur(p.id).status; if (s) c[s]++; });
+  // % , "Clique em Concluir" e o botão Concluir vêm do shim.js do site (iguais em todas as páginas)
+  document.getElementById("barText").textContent = `${c.aprovado + c.ajuste + c.recusado} de ${list.length} respondidas`;
+  document.getElementById("pa").style.width = (c.aprovado/n*100) + "%";
+  document.getElementById("pj").style.width = (c.ajuste/n*100) + "%";
+  document.getElementById("pr").style.width = (c.recusado/n*100) + "%";
+  const wa = document.getElementById("wa");   // sem login as respostas não chegam ao nosso banco: manda o resumo pelo WhatsApp
+  wa.hidden = !(c.aprovado + c.ajuste + c.recusado);
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(summary());
+}
+function render(){ renderFeed(); renderList(); renderBar(); }
+
+async function decide(id, status, nota){
+  const next = {status, nota: status === "ajuste" ? (nota || "") : "", at: new Date().toISOString(), v: ARTES_V[id] || ""};
+  state = {...state, [id]: next}; save(); render();
+  const el = document.getElementById("sv-" + id);
+  if (!db) { if (el) el.textContent = "Salvo neste aparelho"; return; }
+  try { await db.collection("artes").doc(id).set({...next, by: me || null}); if (el) el.textContent = "Salvo"; }
+  catch (e) { if (el) el.textContent = "Salvo neste aparelho"; }
+}
+
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-act]");
+  if (a) { const id = a.dataset.id;
+    if (a.dataset.act === "ajuste") { state = {...state, [id]: {...cur(id), status:"ajuste", v: ARTES_V[id] || ""}}; save(); render(); const t = document.getElementById("n-"+id); if (t) t.focus(); return; }
+    decide(id, a.dataset.act); return; }
+  const n = e.target.closest("[data-note]");
+  if (n) { const id = n.dataset.note; decide(id, "ajuste", document.getElementById("n-"+id).value.trim()); return; }
+  const s = e.target.closest("[data-s]");
+  if (s) { const id = s.dataset.s, len = ARTES[id].length; pos[id] = ((pos[id] || 0) + Number(s.dataset.d) + len) % len; renderList(); }
+});
+
+// Ajuste por voz (Fabio, 11/11): segura, fala e ao soltar vira texto. Nenhum áudio é gravado nem enviado:
+// o próprio celular transcreve e só o texto entra na caixa. Toque rápido = liga, toque de novo = desliga.
+let fala = null;
+function pararFala(){ if (fala) { try { fala.rec.stop(); } catch (e) {} } }
+function iniciarFala(id, btn){
+  pararFala();
+  const rec = new FALA(); rec.lang = "pt-BR"; rec.continuous = true; rec.interimResults = true;
+  const caixa = () => document.getElementById("n-" + id);
+  const base = (caixa()?.value || "").trim();
+  let final = "";
+  const escrever = (parcial) => { const t = caixa(); if (t) t.value = [base, final, parcial].filter(Boolean).join(" ").replace(/\s+/g, " "); };
+  rec.onresult = ev => { let parcial = "";
+    for (let i = ev.resultIndex; i < ev.results.length; i++) { const r = ev.results[i];
+      if (r.isFinal) final = (final + " " + r[0].transcript).trim(); else parcial += r[0].transcript; }
+    escrever(parcial); };
+  const fim = () => { escrever(""); btn.classList.remove("on"); btn.querySelector(".lbl").textContent = "Segure e fale o ajuste"; if (fala && fala.rec === rec) fala = null; };
+  rec.onend = fim;
+  rec.onerror = ev => { fim(); if (ev.error === "not-allowed" || ev.error === "service-not-allowed")
+    alert("Para falar o ajuste, permita o uso do microfone. Ou toque no microfone do teclado."); };
+  fala = {rec, id, inicio: Date.now(), travado: false};
+  btn.classList.add("on"); btn.querySelector(".lbl").textContent = "Ouvindo… solte para terminar";
+  try { rec.start(); } catch (e) { fim(); }
+}
+document.addEventListener("pointerdown", e => { const b = e.target.closest("[data-mic]"); if (!b) return; e.preventDefault();
+  if (fala && fala.travado && fala.id === b.dataset.mic) { pararFala(); return; }
+  iniciarFala(b.dataset.mic, b); });
+["pointerup","pointercancel","pointerleave"].forEach(tipo => document.addEventListener(tipo, e => {
+  if (!fala || !e.target.closest || !e.target.closest("[data-mic]")) return;
+  if (tipo === "pointerup" && Date.now() - fala.inicio < 350) { fala.travado = true; return; }  // toque rápido: segue ouvindo
+  if (!fala.travado) pararFala(); }));
+document.addEventListener("contextmenu", e => { if (e.target.closest("[data-mic]")) e.preventDefault(); });
+
+render();
+(async () => {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const user = await window.claude.use("user");
+    if (user) { try { me = await user.id(); } catch (e) {} }
+    db = await window.claude.use("db");
+    renderBar();
+    if (!db) return;
+    db.collection("artes").onSnapshot(snap => {
+      let changed = false; const next = {...state};
+      snap.docs.forEach(d => { const v = d.data(); if (v && v.status) { next[d.id] = {status:v.status, nota:v.nota || "", at:v.at || "", v:v.v || ""}; changed = true; } });
+      if (changed) { state = next; save(); render(); }
+    });
+  } catch (e) {}
+})();
+</script>
